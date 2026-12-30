@@ -1,7 +1,7 @@
 # 🧪 Level 1 — Component Laboratory
 
 > **Eleven real experiments. One path. Click any box to jump in.** 👇
-> Every module: 👀 explanation → 🖼️ complete circuit → 📋 copyable code → ▶️ simulate → 🐛 troubleshooting → ❓ quiz → 🏆 challenge.
+> Every module: 👀 explanation → 🖼️ complete circuit → 📋 copyable code → ▶️ simulate → 🐛 troubleshooting → ✅ verify by doing → 🏆 challenge.
 
 ## 🗺️ Your path — click a module
 
