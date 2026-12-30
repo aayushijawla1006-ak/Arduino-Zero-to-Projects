@@ -159,7 +159,8 @@ Add a fourth colour sequence, or make all three chase each other (one on at a ti
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Blink LED with Arduino — Block Coding](https://www.youtube.com/watch?v=2JT7P92GKAg) — 9:04 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain LED Blinking to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
