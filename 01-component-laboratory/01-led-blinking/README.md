@@ -5,10 +5,9 @@
 ← [Level 0](../../00-getting-started/README.md) · [All modules](../README.md) · [Next →](../02-dc-motor/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Predict the order and speed of the three colours from the `for` loops and delays.
+- Wire each LED anode/cathode correctly with a series resistor.
+- Change one delay and predict the new pattern before running it.
 
 ## A · Introduction
 An LED (light-emitting diode) turns electrical energy into light. It is the simplest output device: Arduino decides, LED shows. Indicators, traffic lights and status lamps are all this idea scaled up.
@@ -87,7 +86,7 @@ void loop() {
 **Read it as a story:** green blinks 5× slowly (300 ms), red 5× faster (200 ms), yellow 5× fastest (100 ms) — then `loop()` repeats the whole pattern.
 
 ## F · How to test
-Open the [Tinkercad simulation](https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8) and press **Start Simulation**. Start simulation: green flashes slowly five times, red faster, yellow fastest, then the pattern repeats forever.
+Open the [Tinkercad simulation](https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8) and press **Start Simulation**: green flashes slowly five times, red faster, yellow fastest, then the pattern repeats forever.
 
 ## G · Troubleshooting — five classic mistakes
 1. LED never lights — polarity reversed; swap legs.
@@ -96,61 +95,12 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/c0jDq9I8WaG-bli
 4. Only one colour works — check that pin number in code matches the wire.
 5. LED burnt in real life — no series resistor.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. Why does an LED need a series resistor on 5 V?**
-- A. To make it blink
-- B. To limit current
-- C. To change colour
-- D. To store charge
-
-<details><summary>Answer</summary>
-
-**B** — An LED does not limit its own current; the resistor does.
-</details>
-
-**MCQ 2. In this project, which colour blinks fastest?**
-- A. Green
-- B. Red
-- C. Yellow
-- D. All equal
-
-<details><summary>Answer</summary>
-
-**C** — Yellow uses 100 ms delays, the shortest.
-</details>
-
-**MCQ 3. `pinMode(8, OUTPUT)` means…**
-- A. Pin 8 reads a sensor
-- B. Pin 8 can drive an LED
-- C. Pin 8 is ground
-- D. Pin 8 is analog
-
-<details><summary>Answer</summary>
-
-**B** — OUTPUT pins supply HIGH/LOW signals.
-</details>
-
-**Think 1. Why is `loop()` the right place for blinking?**
-
-<details><summary>Answer</summary>
-
-It repeats forever, so the pattern repeats without restarting.
-</details>
-
-**Think 2. What happens if delay(300) becomes delay(30)?**
-
-<details><summary>Answer</summary>
-
-Blinks ten times faster; at some point it looks almost steady.
-</details>
-
-**Debugging challenge. Green LED stays ON and never blinks. Name two likely causes.**
-
-<details><summary>Answer</summary>
-
-Missing `digitalWrite(green, LOW)` in the loop, or the delay/loop structure was removed so OFF is never reached.
-</details>
+- [ ] Run it: green 5× at 300 ms → red 5× at 200 ms → yellow 5× at 100 ms, then repeat.
+- [ ] Change yellow's `delay(100)` to `delay(30)`, predict first, then run — near-steady flicker proves delay sets visible speed.
+- [ ] Point at the line that turns each LED off; if green stayed on, that `LOW` line is your first suspect.
 
 ## I · Mini challenge
 Add a fourth colour sequence, or make all three chase each other (one on at a time).
@@ -161,12 +111,12 @@ Add a fourth colour sequence, or make all three chase each other (one on at a ti
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
 - 🎬 **Watch:** ▶ [Blink LED with Arduino — Block Coding](https://www.youtube.com/watch?v=2JT7P92GKAg) — 9:04 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain LED Blinking to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain LED Blinking to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Level 0](../../00-getting-started/README.md) · [Next →](../02-dc-motor/README.md)
