@@ -5,10 +5,9 @@
 ← [Previous](../06-ultrasonic-sensor/README.md) · [All modules](../README.md) · [Next →](../08-pir-sensor/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Explain the LDR voltage divider and why darkness lowers the A0 reading here.
+- Find the exact serial value where the LED flips at threshold 512.
+- Explain flicker at dusk and what hysteresis fixes.
 
 ## A · Introduction
 An LDR (light-dependent resistor / photoresistor) senses brightness. Street lights that switch themselves on at dusk are this exact circuit at city scale.
@@ -73,61 +72,12 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/2KJtifQDAIB-aut
 4. Inverted behaviour — divider legs swapped flips the relationship.
 5. LED dim — series resistor too large.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. In darkness, LDR resistance…**
-- A. Falls
-- B. Rises
-- C. Vanishes
-- D. Becomes capacitance
-
-<details><summary>Answer</summary>
-
-**B** — Less light, higher resistance.
-</details>
-
-**MCQ 2. Threshold in this code is…**
-- A. 255
-- B. 512
-- C. 1023
-- D. 100
-
-<details><summary>Answer</summary>
-
-**B** — Verified: ≤512 turns LED on.
-</details>
-
-**MCQ 3. A0 reading is…**
-- A. HIGH/LOW
-- B. 0–1023
-- C. 0–255
-- D. Degrees
-
-<details><summary>Answer</summary>
-
-**B** — 10-bit analog input.
-</details>
-
-**Think 1. Why print the value before choosing a threshold?**
-
-<details><summary>Answer</summary>
-
-Thresholds must match your divider's actual numbers, not guesses.
-</details>
-
-**Think 2. What is hysteresis and why do street lights need it?**
-
-<details><summary>Answer</summary>
-
-Different on/off thresholds prevent flickering at twilight.
-</details>
-
-**Debugging challenge. LED turns ON in bright light and OFF in dark. Two possible causes?**
-
-<details><summary>Answer</summary>
-
-Divider legs swapped, or comparison direction inverted in code.
-</details>
+- [ ] Drag the light slider slowly and note the serial value where the LED switches — it should cross 512.
+- [ ] Change 512 to 300 in a copy, predict whether the light now waits for deeper darkness, then run.
+- [ ] Hover at the flip point and observe flicker; that is the problem Section I's hysteresis solves.
 
 ## I · Mini challenge
 Add hysteresis: on below 450, off above 580.
@@ -135,16 +85,16 @@ Add hysteresis: on below 450, off above 580.
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/2KJtifQDAIB-automatic-street-light?sharecode=BLCZkitQMhHuc7x08DI2SQelHLupHMMxCN5PbFjVWTY)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
-- [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
+- [analogRead() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogread/)
 - 🎬 **Watch:** ▶ [Automatic Street Light with LDR — Block Coding](https://www.youtube.com/watch?v=7AZ7Aky9IWI) — 7:12 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [LDR Value Print in LCD — Street Light System](https://www.youtube.com/watch?v=Ye9Kny545D8) — 10:43 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain Automatic Street Light (LDR) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain Automatic Street Light (LDR) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../06-ultrasonic-sensor/README.md) · [Next →](../08-pir-sensor/README.md)
