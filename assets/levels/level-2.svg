@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LEVEL 2 · CODE SPELLS — setup() wakes it. loop() keeps it alive.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#04081f"/><stop offset="0.45" stop-color="#0a1e52"/><stop offset="1" stop-color="#2b0a63"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#e879f9"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#c084fc" stop-opacity="0.5"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity="0.13"/></pattern>
+<clipPath id="clip"><rect width="1200" height="260" rx="24"/></clipPath>
+<filter id="ng" x="-160%" y="-160%" width="420%" height="420%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<rect width="1200" height="260" fill="url(#dots)"/>
+<ellipse cx="950" cy="130" rx="330" ry="170" fill="url(#glow)"/>
+<rect x="0" y="252" width="1200" height="8" fill="url(#acc)"/>
+<!-- left text -->
+<rect x="48" y="38" width="337" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#c084fc" stroke-width="1.5"/>
+<circle cx="70" cy="55" r="5" fill="#c084fc"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="86" y="61" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#c084fc">WRITE YOUR FIRST CODE</text>
+<text x="48" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="0.5" fill="#ffffff">LEVEL 2 · CODE SPELLS</text>
+<rect x="50" y="148" width="120" height="6" rx="3" fill="url(#acc)"/>
+<text x="48" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9ff">setup() wakes it. loop() keeps it alive.</text>
+<text x="48" y="224" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#8fb8dd">DIGITAL · ANALOG · PWM · SERIAL</text>
+
+<rect x="726" y="38" width="420" height="184" rx="16" fill="#060d2b" fill-opacity="0.92" stroke="#a855f7" stroke-width="2.5"/>
+<path d="M726 54 a16 16 0 0 1 16 -16 h388 a16 16 0 0 1 16 16 v18 H726 Z" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="752" cy="55" r="7" fill="#f87171"/><circle cx="776" cy="55" r="7" fill="#fbbf24"/><circle cx="800" cy="55" r="7" fill="#4ade80"/>
+<text x="830" y="61" font-family="'Consolas','Courier New',monospace" font-size="15" fill="#c4b5fd">first_spell.ino</text>
+<g font-family="'Consolas','Courier New',monospace" font-size="19">
+<text x="752" y="104" fill="#e879f9">void <tspan fill="#7dd3fc">setup</tspan><tspan fill="#e2e8f0">() {</tspan></text>
+<text x="780" y="134" fill="#fde68a">pinMode<tspan fill="#e2e8f0">(11, OUTPUT);</tspan></text>
+<text x="752" y="164" fill="#e2e8f0">}</text>
+<text x="752" y="194" fill="#4ade80">digitalWrite<tspan fill="#e2e8f0">(11, HIGH);</tspan></text>
+</g>
+<rect x="1086" y="176" width="11" height="22" fill="#a5f3fc"><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+<circle cx="1112" cy="100" r="26" fill="url(#glow)"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<path d="M1098 108 a14 14 0 0 1 28 0 Z" fill="#f59e0b"><animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/></path>
+<rect x="1095" y="108" width="34" height="6" rx="3" fill="#fde68a"/>
+
+</g>
+</svg>

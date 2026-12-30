@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LEVEL 4 · SMART HOME — Dark outside. Motion inside. House reacts.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#04081f"/><stop offset="0.45" stop-color="#0a1e52"/><stop offset="1" stop-color="#2b0a63"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity="0.13"/></pattern>
+<clipPath id="clip"><rect width="1200" height="260" rx="24"/></clipPath>
+<filter id="ng" x="-160%" y="-160%" width="420%" height="420%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<rect width="1200" height="260" fill="url(#dots)"/>
+<ellipse cx="950" cy="130" rx="330" ry="170" fill="url(#glow)"/>
+<rect x="0" y="252" width="1200" height="8" fill="url(#acc)"/>
+<!-- left text -->
+<rect x="48" y="38" width="246" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#22d3ee" stroke-width="1.5"/>
+<circle cx="70" cy="55" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="86" y="61" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#22d3ee">THE FINAL BOSS</text>
+<text x="48" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="0.5" fill="#ffffff">LEVEL 4 · SMART HOME</text>
+<rect x="50" y="148" width="120" height="6" rx="3" fill="url(#acc)"/>
+<text x="48" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9ff">Dark outside. Motion inside. House reacts.</text>
+<text x="48" y="224" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#8fb8dd">LDR + PIR + GAS + SERVO + LCD</text>
+
+<circle cx="772" cy="62" r="22" fill="#fde68a"><animate attributeName="opacity" values="1;0.55;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="762" cy="54" r="19" fill="#0a1e52"/>
+<g fill="none" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round">
+<path d="M806 150 a34 34 0 0 1 0 44"><animate attributeName="opacity" values="1;0.1;1" dur="1.6s" repeatCount="indefinite"/></path>
+<path d="M788 136 a56 56 0 0 1 0 72"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" repeatCount="indefinite"/></path></g>
+<polygon points="838,112 952,44 1066,112" fill="#123a8f" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+<rect x="862" y="112" width="180" height="104" fill="#0b2a52" stroke="#38bdf8" stroke-width="3"/>
+<rect x="886" y="134" width="46" height="42" rx="5" stroke="#fde68a" stroke-width="3">
+<animate attributeName="fill" values="#f59e0b;#1e3a5f;#f59e0b" dur="3.2s" repeatCount="indefinite"/></rect>
+<path d="M909 134 V176 M886 155 H932" stroke="#0b2a52" stroke-width="3"/>
+<g><animateTransform attributeName="transform" type="rotate" values="0 972 216;-24 972 216;0 972 216" dur="3.2s" repeatCount="indefinite"/>
+<rect x="972" y="142" width="46" height="74" rx="5" fill="#7c3aed" stroke="#c4b5fd" stroke-width="3"/>
+<circle cx="1008" cy="182" r="5" fill="#fde68a"/></g>
+<g fill="#f0abfc">
+<circle cx="1096" cy="196" r="7"><animate attributeName="cy" values="196;120" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="1124" cy="206" r="9"><animate attributeName="cy" values="206;104" dur="3.1s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="3.1s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="1072" cy="210" r="5"><animate attributeName="cy" values="210;140" dur="2.2s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></circle></g>
+<text x="952" y="240" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">LIGHT · MOTION · GAS · DOOR</text>
+
+</g>
+</svg>

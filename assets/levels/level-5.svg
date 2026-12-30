@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LEVEL 5 · BLOCKS TO C++ — Same logic. Real code. Internship energy.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#04081f"/><stop offset="0.45" stop-color="#0a1e52"/><stop offset="1" stop-color="#2b0a63"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fbbf24" stop-opacity="0.5"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity="0.13"/></pattern>
+<clipPath id="clip"><rect width="1200" height="260" rx="24"/></clipPath>
+<filter id="ng" x="-160%" y="-160%" width="420%" height="420%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<rect width="1200" height="260" fill="url(#dots)"/>
+<ellipse cx="950" cy="130" rx="330" ry="170" fill="url(#glow)"/>
+<rect x="0" y="252" width="1200" height="8" fill="url(#acc)"/>
+<!-- left text -->
+<rect x="48" y="38" width="168" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#fbbf24" stroke-width="1.5"/>
+<circle cx="70" cy="55" r="5" fill="#fbbf24"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="86" y="61" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#fbbf24">GRADUATE</text>
+<text x="48" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="0.5" fill="#ffffff">LEVEL 5 · BLOCKS TO C++</text>
+<rect x="50" y="148" width="120" height="6" rx="3" fill="url(#acc)"/>
+<text x="48" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9ff">Same logic. Real code. Internship energy.</text>
+<text x="48" y="224" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#8fb8dd">SIDE BY SIDE · YOUR BLOCKS, REAL CODE</text>
+<g><rect x="736" y="52" width="168" height="40" rx="10" fill="#e8590c"/>
+<rect x="754" y="44" width="34" height="12" rx="5" fill="#e8590c"/>
+<text x="752" y="79" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">forever</text></g><g><rect x="736" y="104" width="196" height="40" rx="10" fill="#1971c2"/>
+<rect x="754" y="96" width="34" height="12" rx="5" fill="#1971c2"/>
+<text x="752" y="131" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">set pin 11 HIGH</text></g><g><rect x="736" y="156" width="168" height="40" rx="10" fill="#2f9e44"/>
+<rect x="754" y="148" width="34" height="12" rx="5" fill="#2f9e44"/>
+<text x="752" y="183" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">wait 1 second</text></g>
+<g stroke="#fbbf24" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<animateTransform attributeName="transform" type="translate" values="0 0;14 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+<path d="M958 130 H1002"/><path d="M984 108 L1006 130 L984 152"/></g>
+<rect x="1022" y="44" width="140" height="172" rx="14" fill="#060d2b" stroke="#f59e0b" stroke-width="2.5"/>
+<text x="1092" y="108" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="36" font-weight="800" fill="#fbbf24">{C++}</text>
+<g font-family="'Consolas','Courier New',monospace" font-size="15" fill="#a5f3fc">
+<text x="1042" y="142">loop() {</text>
+<text x="1058" y="168" fill="#86efac">blink();</text>
+<text x="1042" y="194">}</text></g>
+<circle r="6" fill="#fde68a" filter="url(#ng)"><animateMotion dur="1.4s" repeatCount="indefinite" path="M932 130 H1020"/></circle>
+
+</g>
+</svg>

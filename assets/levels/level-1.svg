@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LEVEL 1 · COMPONENT LAB — 11 components. 11 superpowers. Zero hardware.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#04081f"/><stop offset="0.45" stop-color="#0a1e52"/><stop offset="1" stop-color="#2b0a63"/>
+</linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#38bdf8" stop-opacity="0.5"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity="0.13"/></pattern>
+<clipPath id="clip"><rect width="1200" height="260" rx="24"/></clipPath>
+<filter id="ng" x="-160%" y="-160%" width="420%" height="420%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="260" fill="url(#bg)"/>
+<rect width="1200" height="260" fill="url(#dots)"/>
+<ellipse cx="950" cy="130" rx="330" ry="170" fill="url(#glow)"/>
+<rect x="0" y="252" width="1200" height="8" fill="url(#acc)"/>
+<!-- left text -->
+<rect x="48" y="38" width="298" height="34" rx="17" fill="#ffffff" fill-opacity="0.08" stroke="#38bdf8" stroke-width="1.5"/>
+<circle cx="70" cy="55" r="5" fill="#38bdf8"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="86" y="61" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#38bdf8">11 REAL COMPONENTS</text>
+<text x="48" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="43" font-weight="800" letter-spacing="0.5" fill="#ffffff">LEVEL 1 · COMPONENT LAB</text>
+<rect x="50" y="148" width="120" height="6" rx="3" fill="url(#acc)"/>
+<text x="48" y="190" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9ff">11 components. 11 superpowers. Zero hardware.</text>
+<text x="48" y="224" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" fill="#8fb8dd">LED · MOTORS · SENSORS · LCD</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+<circle cx="770" cy="118" r="46" fill="#ffffff" fill-opacity="0.07" stroke="#fcd34d" stroke-width="3"/>
+<path d="M752 122 a18 18 0 0 1 36 0 Z" fill="#f59e0b"><animate attributeName="opacity" values="1;0.35;1" dur="1.2s" repeatCount="indefinite"/></path><rect x="748" y="122" width="44" height="7" rx="3" fill="#fde68a"/><path d="M762 129 V146 M778 129 V142" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+<text x="770" y="196" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fcd34d">LED</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" begin="0.3s" repeatCount="indefinite"/>
+<circle cx="882" cy="118" r="46" fill="#ffffff" fill-opacity="0.07" stroke="#7dd3fc" stroke-width="3"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 882 118" to="360 882 118" dur="2.6s" repeatCount="indefinite"/>
+<g stroke="#38bdf8" stroke-width="7" stroke-linecap="round"><path d="M882 84 V152"/><path d="M848 118 H916"/><path d="M858 94 L906 142"/><path d="M906 94 L858 142"/></g></g>
+<circle cx="882" cy="118" r="13" fill="#0b2a52" stroke="#a5f3fc" stroke-width="4"/>
+<text x="882" y="196" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">MOTOR</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" begin="0.6s" repeatCount="indefinite"/>
+<circle cx="994" cy="118" r="46" fill="#ffffff" fill-opacity="0.07" stroke="#f0abfc" stroke-width="3"/>
+<rect x="972" y="112" width="44" height="34" rx="7" fill="#7c3aed"/><circle cx="994" cy="112" r="9" fill="#e9d5ff"/>
+<g><animateTransform attributeName="transform" type="rotate" values="-38 994 112;38 994 112;-38 994 112" dur="2.2s" repeatCount="indefinite"/>
+<rect x="990" y="66" width="8" height="48" rx="4" fill="#f0abfc"/><circle cx="994" cy="66" r="7" fill="#f0abfc"/></g>
+<text x="994" y="196" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#f0abfc">SERVO</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="2.4s" begin="0.9s" repeatCount="indefinite"/>
+<circle cx="1096" cy="118" r="46" fill="#ffffff" fill-opacity="0.07" stroke="#5eead4" stroke-width="3"/>
+<rect x="1072" y="100" width="48" height="38" rx="8" fill="#0f766e"/><circle cx="1086" cy="119" r="9" fill="#99f6e4"/><circle cx="1106" cy="119" r="9" fill="#99f6e4"/>
+<g fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round">
+<path d="M1132 104 a22 22 0 0 1 0 30"><animate attributeName="opacity" values="1;0.1;1" dur="1.5s" repeatCount="indefinite"/></path>
+<path d="M1146 92 a38 38 0 0 1 0 54"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.5s" repeatCount="indefinite"/></path></g>
+<text x="1096" y="196" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#5eead4">ULTRASONIC</text></g>
+</g>
+</svg>
