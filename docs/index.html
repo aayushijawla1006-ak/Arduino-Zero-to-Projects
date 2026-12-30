@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARDUINO: ZERO TO PROJECTS</title>
+<meta name="description" content="From your first LED to building intelligent electronic systems. Interactive Arduino learning from real Tinkercad experiments.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">Interactive learning ecosystem</p>
+  <h1>ARDUINO: ZERO TO PROJECTS</h1>
+  <p class="tagline">From Your First LED to Building Intelligent Electronic Systems.</p>
+  <nav aria-label="Main">
+    <a href="#roadmap">Roadmap</a><a href="#modules">Modules</a><a href="#quiz">Quiz</a>
+    <a href="#games">Challenges</a><a href="#trouble">Troubleshooting</a><a href="#prompts">AI Tutor</a>
+  </nav>
+  <div class="progress-wrap" aria-label="Your progress">
+    <div class="progress-bar"><div id="progressFill"></div></div>
+    <p id="progressText">Progress: 0%</p>
+    <p class="fine">Progress is stored in this browser only (localStorage) and does not sync across devices. Marking complete records activity — mastery means explaining it without looking.</p>
+  </div>
+</header>
+<main>
+  <section id="roadmap" aria-labelledby="roadmapH"><h2 id="roadmapH">Learning Roadmap</h2><ol id="roadmapList" class="roadmap"></ol></section>
+
+  <section id="modules" aria-labelledby="modulesH">
+    <h2 id="modulesH">Component Laboratory</h2>
+    <label for="search">Search modules</label>
+    <input id="search" type="search" placeholder="Try: servo, gas, LCD, PWM…" autocomplete="off">
+    <div id="cards" class="cards"></div>
+    <article class="card smart">
+      <h3>Level 4 · Multi-Sensor Smart Home Monitoring System</h3>
+      <p>LDR lighting + PIR motion + MQ-2 gas + servo door + LCD. Educational simulation only — not a certified security system.</p>
+      <p><a id="smartLink" href="#" target="_blank" rel="noopener">▶ Open simulation</a> · <a href="../04-integrated-projects/smart-home-monitoring-system/README.md">Read the project page</a></p>
+    </article>
+  </section>
+
+  <section id="quiz" aria-labelledby="quizH">
+    <h2 id="quizH">Knowledge Quiz</h2>
+    <p>Instant feedback, explanations, score and retry. Questions come from the modules' verified content.</p>
+    <div id="quizBox"></div>
+    <p id="score" aria-live="polite"></p>
+    <button id="retryQuiz" type="button">Retry quiz</button>
+  </section>
+
+  <section id="games" aria-labelledby="gamesH">
+    <h2 id="gamesH">Challenges</h2>
+    <h3>Guess the Component</h3><div id="guessBox"></div>
+    <h3>Circuit Detective</h3><div id="detectiveBox"></div>
+    <h3>Predict the Output</h3><div id="predictBox"></div>
+    <h3>Pin Identification — match pin to function</h3><div id="pinBox"></div>
+  </section>
+
+  <section id="trouble" aria-labelledby="troubleH">
+    <h2 id="troubleH">Troubleshooting Search</h2>
+    <label for="troubleSearch">Describe the problem</label>
+    <input id="troubleSearch" type="search" placeholder="Try: LCD, motor, zero…" autocomplete="off">
+    <ul id="troubleList"></ul>
+  </section>
+
+  <section id="prompts" aria-labelledby="promptsH">
+    <h2 id="promptsH">Learn With AI — Copyable Prompts</h2>
+    <p>Paste into a new <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> conversation. Self-contained, no personal history needed.</p>
+    <div id="promptBox"></div>
+  </section>
+</main>
+<footer>
+  <p>Experiments by Aayushi (<a href="https://github.com/aayushijawla1-dev">@aayushijawla1-dev</a>) · Documentation AI-assisted and verified against her actual circuits · <a href="../README.md">Repository README</a></p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
