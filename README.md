@@ -9,7 +9,7 @@
 <tr>
 <td align="center" width="25%"><a href="00-getting-started/README.md"><b>🚀 START<br>Level 0</b></a></td>
 <td align="center" width="25%"><a href="01-component-laboratory/README.md"><b>🧪 ENTER<br>the Lab</b></a></td>
-<td align="center" width="25%"><a href="docs/index.html"><b>🎮 PLAY<br>&amp; Learn</b></a></td>
+<td align="center" width="25%"><a href="06-practice-and-challenges/README.md"><b>🛠️ MINI<br>Challenges</b></a></td>
 <td align="center" width="25%"><a href="04-integrated-projects/smart-home-monitoring-system/README.md"><b>🏠 FINAL BOSS<br>Smart Home</b></a></td>
 </tr>
 </table>
@@ -401,7 +401,6 @@ flowchart LR
 05-blocks-to-cpp/            🏆 Level 5 — side-by-side conversion
 06-practice-and-challenges/  🛠️ Mini challenges: tweak → situation → integrate
 07-learning-resources/       📚 Official docs, AI prompts, videos
-docs/                        🌐 Interactive website (GitHub Pages)
 assets/                      🎨 Banner, component strip, level banners, diagrams
 ```
 
@@ -419,7 +418,7 @@ assets/                      🎨 Banner, component strip, level banners, diagra
 
 - 👩‍💻 Created by **Aayushi** ([@aayushijawla1006-ak](https://github.com/aayushijawla1006-ak))
 - 🧪 **Her work:** the Tinkercad experiments linked throughout
-- 🤖 **AI-assisted:** documentation, challenges, website — verified against her actual circuits
+- 🤖 **AI-assisted:** documentation and challenges — verified against her actual circuits
 - 🌐 **External:** Arduino docs and linked videos belong to their creators
 - 🔍 Unreadable resistor values / wire ends are marked as such — never invented
 
@@ -429,7 +428,7 @@ assets/                      🎨 Banner, component strip, level banners, diagra
 
 ## 🚀 Zero is not a disadvantage.<br/>Zero is the starting line.
 
-### [🌱 Start at Level 0](00-getting-started/README.md) &nbsp;·&nbsp; [🧪 Enter the Lab](01-component-laboratory/README.md) &nbsp;·&nbsp; [🎮 Play & Learn](docs/index.html)
+### [🌱 Start at Level 0](00-getting-started/README.md) &nbsp;·&nbsp; [🧪 Enter the Lab](01-component-laboratory/README.md) &nbsp;·&nbsp; [🛠️ Mini Challenges](06-practice-and-challenges/README.md)
 
 *💡 Every expert was once a noob who pressed Start.* ▶️
 

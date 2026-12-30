@@ -29,14 +29,11 @@ more accurate, never rewrite it.
 | `04-integrated-projects/` | The Multi-Sensor Smart Home project |
 | `06-practice-and-challenges/` | Mini Challenges hub + modification challenges |
 | `07-learning-resources/` | Official docs, AI tutor prompts, video library |
-| `docs/` | Interactive website (GitHub Pages) — keep it in sync with module content |
 | `assets/` | Banner, component strip, and level artwork |
 
 ## Before you submit
 
 - ✅ Check that every internal link and image you touched still resolves.
-- ✅ If you changed a module, check whether `docs/data/course.json` needs the
-  same change.
 - ✅ Add a line to [CHANGELOG.md](CHANGELOG.md) under *Unreleased*.
 - ✅ Keep the root [README.md](README.md) a map, not a copy: link to the
   module or challenge hub instead of duplicating its content.
