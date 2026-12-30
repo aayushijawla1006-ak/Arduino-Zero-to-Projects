@@ -73,8 +73,8 @@
 <summary>🏆 <b>Advanced mode — your exact first 3 clicks</b></summary>
 
 1. 👉 [Blocks to C++](05-blocks-to-cpp/README.md) — your blocks, translated side by side
-2. 👉 [Debugging challenges](06-practice-and-challenges/debugging-challenges.md) — hunt real bugs, engineer-style
-3. 👉 [Modification challenges](06-practice-and-challenges/modification-challenges.md) — remix a circuit into something new
+2. 👉 [Mini Challenges](06-practice-and-challenges/README.md) — tweak, add situations, integrate components
+3. 👉 [Smart Home upgrades](06-practice-and-challenges/README.md#-smart-home-upgrades) — level up the final boss
 
 </details>
 
@@ -200,7 +200,7 @@ flowchart LR
     B --> C["▶️ SIMULATE<br/>press Start"]
     C --> D["📋 COPY<br/>paste the code"]
     D --> E["🔧 BREAK IT<br/>change one value"]
-    E --> F["❓ TEST<br/>quiz + debug"]
+    E --> F["🛠️ CHALLENGE<br/>tweak + integrate"]
     F --> G["🏆 LEVEL UP<br/>next module"]
     classDef s1 fill:#d9f7e3,stroke:#2ea44f,stroke-width:2px,color:#0b2a52
     classDef s2 fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
@@ -448,36 +448,57 @@ flowchart LR
 
 ---
 
-## 🎮 Practice — play to learn
+## 🛠️ Mini Challenges — learn by doing
 
 > [!TIP]
-> **Wrong answers teach faster than right ones.** Guess first, peek later.
+> **Don't just read it. Break it, tweak it, combine it.** Start with one component, add a situation, then integrate two — that's exactly how the Smart Home was built.
 
-- 🎯 [Interactive website](docs/index.html) — quizzes with instant explanations
-- 🕵️ **Circuit Detective** · 🔮 **Predict the Output** · 📌 **Pin Matching** · 🔎 **Search**
-- 📈 Progress saved in your browser — this device only, no fake sync
+```mermaid
+flowchart LR
+    A["🟢 LEVEL A<br/>Tweak 1 component"] --> B["🟡 LEVEL B<br/>Add a situation"]
+    B --> C["🟠 LEVEL C<br/>Integrate 2 components"]
+    C --> D["🏠 SMART HOME<br/>Upgrade the final boss"]
+    click A "06-practice-and-challenges/README.md#-level-a--tweak-one-component" "Level A challenges"
+    click B "06-practice-and-challenges/README.md#-level-b--add-a-situation" "Level B challenges"
+    click C "06-practice-and-challenges/README.md#-level-c--integrate-two-components" "Level C challenges"
+    click D "06-practice-and-challenges/README.md#-smart-home-upgrades" "Smart Home upgrades"
+    style A fill:#14532d,stroke:#4ade80,color:#ffffff
+    style B fill:#713f12,stroke:#facc15,color:#ffffff
+    style C fill:#7c2d12,stroke:#fb923c,color:#ffffff
+    style D fill:#0b2a52,stroke:#39c2d7,color:#ffffff
+```
 
-<details>
-<summary>❓ <b>60-second quiz — think first, then click</b></summary>
+### 🟢 Level A — Tweak one component
 
-**Q1.** 💡 LED wired to pin 11, code says `digitalWrite(10, HIGH)`. What happens?
-- A) LED glows · B) Nothing · C) Arduino resets
+| Mission | Components | ✅ Success check | Start |
+| --- | --- | --- | --- |
+| 🚦 **Traffic-light blink** — red 2 s, yellow 0.5 s, green 2 s, repeat | 3 LEDs | Correct order + timing, no overlap | [Module 01](01-component-laboratory/01-led-blinking/README.md) |
+| 🎚️ **Threshold hunter** — find the exact LDR value where your room flips dark | LDR + LED | You can state your threshold number | [Module 07](01-component-laboratory/07-ldr-street-light/README.md) |
+| 🦾 **Servo dance** — 0° → 45° → 90° → 180° → back, 1 s each | Servo | Smooth stops at every angle | [Module 04](01-component-laboratory/04-servo-motor/README.md) |
+| 🌫️ **Gas baseline** — record normal reading, then set alarm at baseline + 100 | MQ-2 | Alarm only when gas rises | [Module 05](01-component-laboratory/05-gas-sensor/README.md) |
 
-**Q2.** 🌗 LDR reading drops from 800 → 200. Brighter or darker?
+### 🟡 Level B — Add a situation
 
-**Q3.** 🎛️ Potentiometer gives 0–1023, PWM needs 0–255. Which function converts?
+| Mission | Situation | ✅ Success check | Start |
+| --- | --- | --- | --- |
+| 🌙 **Night guard** — light ON only when dark **AND** motion | LDR + PIR + LED | Bright+motion = OFF, dark+still = OFF, dark+motion = ON | [07](01-component-laboratory/07-ldr-street-light/README.md) + [08](01-component-laboratory/08-pir-sensor/README.md) |
+| 🚨 **Gas alarm** — gas high → LED blinks fast, else slow heartbeat | MQ-2 + LED | Two clearly different blink speeds | [Module 05](01-component-laboratory/05-gas-sensor/README.md) |
+| 📏 **Parking sensor** — far = LED off, near = slow blink, too near = solid ON | Ultrasonic + LED | All 3 zones work as object moves | [Module 06](01-component-laboratory/06-ultrasonic-sensor/README.md) |
+| 🔘 **Double-press** — 1 press = LED on, 2nd press = LED off (toggle) | Button + LED | LED remembers state between presses | [Module 03](01-component-laboratory/03-push-button/README.md) |
 
-<details>
-<summary>✅ <b>Answers — no peeking before guessing!</b></summary>
+### 🟠 Level C — Integrate two components
 
-- **Q1: B** — wrong pin, LED never gets power. This exact bug lives in Module 02. 🐛
-- **Q2: Darker** — less light, lower reading, street light turns ON (Module 07). 🌙
-- **Q3: `map()`** — Module 11 maps 0–1023 → 30–255. 🎚️
+| Mission | Integration | ✅ Success check | Start |
+| --- | --- | --- | --- |
+| 🚪 **Button door** — press → servo opens 90° + LED on, release → closes | Button + Servo + LED | Door + light always agree | [Module 04](01-component-laboratory/04-servo-motor/README.md) |
+| 🖥️ **Light meter** — LCD shows live LDR value + `DARK`/`BRIGHT` | LDR + LCD | Numbers change as you cover the LDR | [07](01-component-laboratory/07-ldr-street-light/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
+| 👁️ **Motion door** — PIR sees you → servo door opens for 3 s | PIR + Servo | Opens on motion, auto-closes | [08](01-component-laboratory/08-pir-sensor/README.md) + [04](01-component-laboratory/04-servo-motor/README.md) |
+| 📏 **Distance display** — ultrasonic distance live on LCD in cm | Ultrasonic + LCD | LCD tracks the moving object | [06](01-component-laboratory/06-ultrasonic-sensor/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
+| 🎛️ **Knob steering** — potentiometer directly controls servo angle | Pot + Servo | Full knob turn = 0° → 180° | [11](01-component-laboratory/11-potentiometer/README.md) + [04](01-component-laboratory/04-servo-motor/README.md) |
+| 🌫️ **Gas monitor** — LCD shows gas value + `SAFE`/`DANGER` | MQ-2 + LCD | Warning flips at your threshold | [05](01-component-laboratory/05-gas-sensor/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
 
-</details>
-</details>
-
-- 📝 Reading arena: [MCQs](06-practice-and-challenges/mcqs.md) · [Circuit puzzles](06-practice-and-challenges/circuit-puzzles.md) · [Debugging](06-practice-and-challenges/debugging-challenges.md) · [Modifications](06-practice-and-challenges/modification-challenges.md)
+- 🏠 **Final boss upgrades** — live sensor values on the Smart Home LCD, gas + motion together, door that stays open while gas is high → [all challenge cards](06-practice-and-challenges/README.md)
+- 📋 Rule of the ladder: finish one level before jumping — every challenge reuses a circuit you already simulated
 
 ## ✅ Your progress checklist
 
@@ -504,12 +525,12 @@ flowchart LR
 
 ```
 00-getting-started/          🌱 Level 0 — electronics, Uno, breadboard, Tinkercad
-01-component-laboratory/     🧪 Level 1 — 11 modules: circuit, copyable code, quiz
+01-component-laboratory/     🧪 Level 1 — 11 modules: circuit, copyable code, challenges
 02-arduino-programming/      💻 Level 2 — core functions, I/O, PWM, serial
 03-circuit-integration/      🔗 Level 3 — combining components
 04-integrated-projects/      🏠 Level 4 — Multi-Sensor Smart Home
 05-blocks-to-cpp/            🏆 Level 5 — side-by-side conversion
-06-practice-and-challenges/  🎮 MCQs, puzzles, debugging, modifications
+06-practice-and-challenges/  🛠️ Mini challenges: tweak → situation → integrate
 07-learning-resources/       📚 Official docs, AI prompts, videos
 docs/                        🌐 Interactive website (GitHub Pages)
 assets/                      🎨 Banner, component strip, level banners, diagrams
@@ -529,7 +550,7 @@ assets/                      🎨 Banner, component strip, level banners, diagra
 
 - 👩‍💻 Created by **Aayushi** ([@aayushijawla1-dev](https://github.com/aayushijawla1-dev))
 - 🧪 **Her work:** the Tinkercad experiments linked throughout
-- 🤖 **AI-assisted:** documentation, quizzes, website — verified against her actual circuits
+- 🤖 **AI-assisted:** documentation, challenges, website — verified against her actual circuits
 - 🌐 **External:** Arduino docs and linked videos belong to their creators
 - 🔍 Unreadable resistor values / wire ends are marked as such — never invented
 
