@@ -132,7 +132,9 @@ Fix the pin mismatch, then make the motor run 2 s forward, pause 1 s, 2 s revers
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/9MhzYprteAd-dc-motor?sharecode=v2_8fbj4tpFE5uawecLwHA-XuEwqtA1vglFN89tf8ko)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [DC Motor Operate with Arduino — Block Coding](https://www.youtube.com/watch?v=omqyCXT-zRk) — 3:41 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Arduino Interface with BO Motor](https://www.youtube.com/watch?v=t3prKfqIrI8) — 5:35 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain DC Motor to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
