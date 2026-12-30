@@ -20,6 +20,66 @@
 
 ---
 
+## 🎚️ Switch your mode — *start where YOU are*
+
+> [!TIP]
+> **No wrong door.** Pick the row that sounds like you today. You can switch modes any time — the levels connect.
+
+| 🎚️ Mode | 🙋 You are here if… | 🎯 Your goal | 👉 Jump in |
+|---|---|---|---|
+| 🌱 **Beginner** | "Electronics? Never touched it." | Light your first LED and *get* voltage/current | **[▶ Start Level 0](00-getting-started/README.md)** |
+| 🧪 **Some basics** | Voltage & current make sense | Wire + code 11 real components | **[▶ Enter Level 1 Lab](01-component-laboratory/README.md)** |
+| 💻 **Coder, new hardware** | You code, but pins scare you | Translate code skills into circuits | **[▶ Start Level 2](02-arduino-programming/README.md)** |
+| 🔗 **Intermediate** | You can wire sensors already | Skip ahead — build systems & projects | **[▶ Jump to Projects](#-level-4--the-smart-home)** |
+| 🏆 **Advanced** | Blocks feel too easy now | Graduate to real Arduino C++ | **[▶ Start Level 5](05-blocks-to-cpp/README.md)** |
+
+<details>
+<summary>🌱 <b>Beginner mode — your exact first 3 clicks</b></summary>
+
+1. 👉 [Getting Started](00-getting-started/README.md) — voltage, current, breadboard, every Uno pin
+2. 👉 [Module 01 · LED Blinking](01-component-laboratory/01-led-blinking/README.md) — see the complete circuit first
+3. 👉 [▶ Simulate it live](https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8) — press **Start**, watch three LEDs blink at three speeds
+
+</details>
+
+<details>
+<summary>🧪 <b>Some-basics mode — your exact first 3 clicks</b></summary>
+
+1. 👉 [Component Laboratory](01-component-laboratory/README.md) — the full 11-module map
+2. 👉 [Module 04 · Servo + Push Button](01-component-laboratory/04-servo-motor/README.md) — press → 90°, release → 0°
+3. 👉 [Module 06 · Ultrasonic](01-component-laboratory/06-ultrasonic-sensor/README.md) — see with sound, like a bat
+
+</details>
+
+<details>
+<summary>💻 <b>Coder mode — your exact first 3 clicks</b></summary>
+
+1. 👉 [Arduino Programming](02-arduino-programming/README.md) — `setup()`, `loop()`, pins, PWM, serial
+2. 👉 [Module 07 · Automatic Street Light](01-component-laboratory/07-ldr-street-light/README.md) — your first `if` that controls the real world
+3. 👉 [Module 11 · Potentiometer](01-component-laboratory/11-potentiometer/README.md) — `map()` 0–1023 → brightness
+
+</details>
+
+<details>
+<summary>🔗 <b>Intermediate mode — jump straight to projects, 3 clicks</b></summary>
+
+1. 👉 [Circuit Integration](03-circuit-integration/README.md) — make sensors talk to each other
+2. 👉 [🏠 Smart Home project](#-level-4--the-smart-home) — the final boss, end to end
+3. 👉 [▶ Simulate the Smart Home](https://www.tinkercad.com/things/j2nBKdFDOFA-multi-sensor-smart-home-monitoring-system?sharecode=1d7zg58IcJM6XY9qPIFBYHqIAecliBQyu4PtRoV5OdU) — darken it, move, raise the gas
+
+</details>
+
+<details>
+<summary>🏆 <b>Advanced mode — your exact first 3 clicks</b></summary>
+
+1. 👉 [Blocks to C++](05-blocks-to-cpp/README.md) — your blocks, translated side by side
+2. 👉 [Debugging challenges](06-practice-and-challenges/debugging-challenges.md) — hunt real bugs, engineer-style
+3. 👉 [Modification challenges](06-practice-and-challenges/modification-challenges.md) — remix a circuit into something new
+
+</details>
+
+---
+
 ## 🗺️ The whole course — one mindmap
 
 > [!TIP]
@@ -118,16 +178,6 @@ flowchart TD
     class E,G b
 ```
 
-## 🧭 Pick your character
-
-| 🎭 If you are… | 🛣️ Your route | 👉 First click |
-|---|---|---|
-| 🌱 **Total beginner** | 0 → 1 → 2 → 3 → 4 → 5, no skipping | [Getting Started](00-getting-started/README.md) |
-| 🧪 **Hands-on learner** | Circuits first, theory when stuck | [Component Lab](01-component-laboratory/README.md) |
-| 💻 **Coder, new to hardware** | Level 2 speedrun, then every sensor | [Programming](02-arduino-programming/README.md) |
-| 🏠 **Project hunter** | Peek at the boss, then earn it | [Smart Home](04-integrated-projects/smart-home-monitoring-system/README.md) |
-| 🎮 **Quiz lover** | Play first, learn from wrong answers | [Interactive Website](docs/index.html) |
-
 ---
 
 ## ✨ Why this course hits different
@@ -164,7 +214,20 @@ flowchart LR
 
 ---
 
+---
+
+## 🌱 Level 0 · Spawn Point
+
+<img src="assets/levels/level-0.svg" width="100%" alt="Level 0 Spawn Point — battery, resistor and your first glowing LED">
+
+- 🔋 **Voltage = push, current = flow, resistance = control** — the only three ideas you need to start
+- 🍞 Breadboard decoded + every Uno pin explained, no jargon walls
+- 👉 **[Start Level 0 →](00-getting-started/README.md)**
+
 ## 🧪 Level 1 · The Component Laboratory
+
+<img src="assets/levels/level-1.svg" width="100%" alt="Level 1 Component Lab — LED, spinning motor, sweeping servo and ultrasonic waves">
+
 
 > [!TIP]
 > 👇 **Every card = the complete circuit.** Click the image to open the module. Click **▶ Simulate** to run it live in Tinkercad.
@@ -279,7 +342,32 @@ flowchart LR
 
 ---
 
+---
+
+## 💻 Level 2 · Code Spells
+
+<img src="assets/levels/level-2.svg" width="100%" alt="Level 2 Code Spells — Arduino code typing itself, LED switching on">
+
+- ▶️ `setup()` runs once, `loop()` runs forever — that's the whole magic trick
+- 🔛 Digital ON/OFF · 🎚️ analog 0–1023 · 🌈 PWM brightness · 🖨️ serial monitor
+- 👉 **[Start Level 2 →](02-arduino-programming/README.md)**
+
+---
+
+## 🔗 Level 3 · Combine Powers
+
+<img src="assets/levels/level-3.svg" width="100%" alt="Level 3 Combine Powers — LDR, PIR and gas sensors feeding one Arduino that reacts">
+
+- 🧠 **Thresholds + decisions** — when does "dark" become "turn the light on"?
+- 🐛 Debug a whole system, not just one wire
+- 👉 **[Start Level 3 →](03-circuit-integration/README.md)**
+
+---
+
 ## 🏠 Level 4 · The Smart Home
+
+<img src="assets/levels/level-4.svg" width="100%" alt="Level 4 Smart Home — house reacting to darkness, motion and gas">
+
 
 ### 🌙 *Dark outside. Someone moves. Gas rises. The house reacts.*
 
@@ -316,6 +404,18 @@ flowchart LR
 - 💡 **Dark OR motion → LED on.** Two sensors, one smart decision — traced step by step in the project page.
 - 🔜 **Next upgrade:** live sensor values dancing on the LCD.
 - ⚠️ Educational Tinkercad simulation only — **not** a certified home security system.
+
+---
+
+---
+
+## 🏆 Level 5 · Blocks to C++
+
+<img src="assets/levels/level-5.svg" width="100%" alt="Level 5 Blocks to C++ — colourful blocks morphing into real Arduino code">
+
+- 🧩 **Same logic, real code** — every block you placed, translated side by side
+- 👀 Read it, type it, break it, fix it — that's how C++ stops being scary
+- 👉 **[Start Level 5 →](05-blocks-to-cpp/README.md)**
 
 ---
 
@@ -381,7 +481,7 @@ flowchart LR
 06-practice-and-challenges/  🎮 MCQs, puzzles, debugging, modifications
 07-learning-resources/       📚 Official docs, AI prompts, videos
 docs/                        🌐 Interactive website (GitHub Pages)
-assets/                      🎨 Banner and diagrams
+assets/                      🎨 Banner, animated level banners, diagrams
 ```
 
 </details>
