@@ -2,65 +2,113 @@
 
 <img src="assets/banner/banner.svg" width="100%" alt="ARDUINO: ZERO TO PROJECTS — From your first LED to building intelligent electronic systems">
 
-# Arduino: Zero to Projects
+# ⚡ Arduino: Zero to Projects ⚡
 
-**From your first LED to building intelligent electronic systems.**
+### *From your first LED 💡 to building intelligent electronic systems 🤖*
 
-A complete, simulation-first Arduino course built from real experiments —
-every circuit complete in frame, every line of code copyable, every bug kept as a lesson.
+![Modules](https://img.shields.io/badge/modules-11-1256a0?style=for-the-badge)
+![Simulations](https://img.shields.io/badge/Tinkercad_simulations-12-39c2d7?style=for-the-badge)
+![Levels](https://img.shields.io/badge/levels-0_to_5-0b2a52?style=for-the-badge)
+![Hardware](https://img.shields.io/badge/hardware_needed-none-2ea44f?style=for-the-badge)
 
-**[Start at Level 0](00-getting-started/README.md)** &nbsp;·&nbsp; **[Component Laboratory](01-component-laboratory/README.md)** &nbsp;·&nbsp; **[Interactive Website](docs/index.html)** &nbsp;·&nbsp; **[Smart Home Project](04-integrated-projects/smart-home-monitoring-system/README.md)**
-
-<sub>11 component modules · 12 Tinkercad simulations · Levels 0–5 · Arduino Uno · Blocks + C++ · No hardware needed</sub>
+**[🚀 Start at Level 0](00-getting-started/README.md)** &nbsp;·&nbsp; **[🧪 Component Lab](01-component-laboratory/README.md)** &nbsp;·&nbsp; **[🎮 Interactive Website](docs/index.html)** &nbsp;·&nbsp; **[🏠 Smart Home](04-integrated-projects/smart-home-monitoring-system/README.md)**
 
 </div>
 
 ---
 
-## Why this exists
+## 🗺️ The whole course — one mindmap
 
-Most Arduino tutorials show you a finished circuit and code to copy. This one shows you the **learning itself**: eleven real Tinkercad experiments by a beginner, verified wire by wire and documented honestly — including the mistakes. A pin mismatch in Module 02. An LED wired but never driven in Module 04. An empty canvas in Module 03. Each one became a debugging lesson instead of being hidden.
+```mermaid
+mindmap
+  root((⚡ Arduino Zero to Projects))
+    🌱 Level 0 Basics
+      Voltage · Current · Resistance
+      Breadboard secrets
+      Every Uno pin
+      Tinkercad setup
+    🧪 Level 1 Component Lab
+      💡 LED · 🔘 Button
+      ⚙️ DC Motor · Servo · L293D
+      👁️ PIR · 📏 Ultrasonic · 🌗 LDR
+      🌫️ Gas MQ-2 · 🎛️ Potentiometer
+      🖥️ LCD 16x2
+    💻 Level 2 Programming
+      setup and loop
+      Digital in · Digital out
+      Analog read · PWM
+      Serial monitor
+    🔗 Level 3 Integration
+      Sensors talk together
+      Thresholds and decisions
+      Debug a whole system
+    🏠 Level 4 Smart Home
+      Auto light · Motion · Gas
+      Servo door · LCD greeting
+    🏆 Level 5 Blocks to C++
+      Your blocks, real code
+      Side by side
+```
 
-You need no hardware. Every circuit runs in Tinkercad, free, in your browser.
+## 🎯 Where do I start?
 
-## How to use it
+```mermaid
+flowchart TD
+    A{"🤔 What is your level today?"} -->|"Never touched electronics"| B["🌱 LEVEL 0<br/>Basics first"]
+    A -->|"I know voltage and current"| C["🧪 LEVEL 1<br/>Component Lab"]
+    A -->|"I can wire sensors already"| D["🔗 LEVEL 3<br/>Integration"]
+    A -->|"Just show me the final project"| E["🏠 LEVEL 4<br/>Smart Home"]
+    B --> C --> F["💻 LEVEL 2<br/>Programming"] --> D --> E --> G["🏆 LEVEL 5<br/>Blocks to C++"]
+    style A fill:#0b2a52,stroke:#39c2d7,stroke-width:2px,color:#ffffff
+    style B fill:#e8f6fa,stroke:#39c2d7,stroke-width:2px,color:#0b2a52
+    style C fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
+    style D fill:#e8f6fa,stroke:#39c2d7,stroke-width:2px,color:#0b2a52
+    style E fill:#0b2a52,stroke:#39c2d7,stroke-width:2px,color:#ffffff
+    style F fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
+    style G fill:#1256a0,stroke:#7ee0f2,stroke-width:2px,color:#ffffff
+```
 
-| Step | Do this |
-|---|---|
-| **1 · Read** | One module at a time. Plain English first, technical depth second, knowledge check at the end. |
-| **2 · Simulate** | Click **▶ Simulate**, press Start, change values, break things safely. |
-| **3 · Copy & change** | Every module's code is copyable text — never a screenshot. Paste it, run it, modify one number, predict before you press Start. |
-| **4 · Test yourself** | Quizzes, Circuit Detective and debugging challenges in the [practice section](06-practice-and-challenges/README.md) and on the [interactive website](docs/index.html). |
+## 🧭 Choose your path
 
-## The journey
+| If you are… | Your path | First click |
+|---|---|---|
+| 🌱 **Total beginner** | Level 0 → 1 → 2 → 3 → 4 → 5 | [Getting Started](00-getting-started/README.md) |
+| 🧪 **Hands-on learner** | Jump into circuits, read theory when stuck | [Component Lab](01-component-laboratory/README.md) |
+| 💻 **Coder, new to hardware** | Level 2 fast, then every sensor in Level 1 | [Programming](02-arduino-programming/README.md) |
+| 🏠 **Project hunter** | Peek at Smart Home, then earn it module by module | [Smart Home](04-integrated-projects/smart-home-monitoring-system/README.md) |
+| 🎮 **Quiz lover** | Play first, learn from every wrong answer | [Interactive Website](docs/index.html) |
+
+## ✨ Why this course hits different
+
+- 🖼️ **Complete circuits** — full Arduino, every component, all wires in frame. Nothing cropped.
+- 📋 **Copyable code** — never a code screenshot. Copy → paste → run → change one number.
+- 🧩 **Clean blocks** — Blocks projects show tidy block screenshots + equivalent C++.
+- 🐛 **Real bugs kept** — a pin mismatch, an LED never driven, an empty canvas. Each one is a lesson.
+- 💸 **Zero cost** — everything runs free in Tinkercad. No hardware. No kit. Just a browser.
+- ✅ **Honest labels** — original vs fixed vs created-for-learning is always marked.
+
+## 🔁 How every module works
 
 ```mermaid
 flowchart LR
-    L0["LEVEL 0<br/>Electronics basics"] --> L1["LEVEL 1<br/>Component laboratory"]
-    L1 --> L2["LEVEL 2<br/>Arduino programming"]
-    L2 --> L3["LEVEL 3<br/>Circuit integration"]
-    L3 --> L4["LEVEL 4<br/>Smart Home project"]
-    L4 --> L5["LEVEL 5<br/>Blocks to C++"]
-    style L0 fill:#e8f6fa,stroke:#39c2d7,stroke-width:2px,color:#0b2a52
-    style L1 fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
-    style L2 fill:#e8f6fa,stroke:#39c2d7,stroke-width:2px,color:#0b2a52
-    style L3 fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
-    style L4 fill:#0b2a52,stroke:#39c2d7,stroke-width:2px,color:#ffffff
-    style L5 fill:#1256a0,stroke:#7ee0f2,stroke-width:2px,color:#ffffff
+    A["👀 SEE<br/>complete circuit"] --> B["🧠 UNDERSTAND<br/>how it works inside"]
+    B --> C["▶️ SIMULATE<br/>press Start in Tinkercad"]
+    C --> D["📋 COPY CODE<br/>paste and run"]
+    D --> E["🔧 BREAK IT<br/>change one value"]
+    E --> F["❓ TEST YOURSELF<br/>quiz + debugging"]
+    F --> G["🏆 NEXT MODULE<br/>one level stronger"]
+    style A fill:#e8f6fa,stroke:#39c2d7,color:#0b2a52
+    style B fill:#d7f1fa,stroke:#1256a0,color:#0b2a52
+    style C fill:#0b2a52,stroke:#39c2d7,color:#ffffff
+    style D fill:#d7f1fa,stroke:#1256a0,color:#0b2a52
+    style E fill:#e8f6fa,stroke:#39c2d7,color:#0b2a52
+    style F fill:#d7f1fa,stroke:#1256a0,color:#0b2a52
+    style G fill:#1256a0,stroke:#7ee0f2,color:#ffffff
 ```
 
-| Level | What you gain | Start |
-|---|---|---|
-| **0 · Basics** | Voltage, current, resistance — what they actually mean; the breadboard; every Uno pin | [Getting Started](00-getting-started/README.md) |
-| **1 · Component Lab** | Eleven components, one at a time: circuit, code, test, troubleshoot, quiz | [Component Laboratory](01-component-laboratory/README.md) |
-| **2 · Programming** | `setup()`/`loop()`, digital & analog I/O, PWM, serial — each function properly | [Programming](02-arduino-programming/README.md) |
-| **3 · Integration** | Sensors working together: thresholds, decisions, debugging a system | [Integration](03-circuit-integration/README.md) |
-| **4 · Smart Home** | Five subsystems combined into one monitoring system | [Smart Home](04-integrated-projects/smart-home-monitoring-system/README.md) |
-| **5 · Blocks → C++** | Your own block logic translated to Arduino C++, side by side | [Blocks to C++](05-blocks-to-cpp/README.md) |
+## 🧪 Level 1 · The Component Laboratory
 
-## Level 1 · The Component Laboratory
-
-Every screenshot below is the complete circuit — full Arduino, every component, all wires. Click one to open its module.
+> 👇 Every image = the **complete circuit**. Click a card to open its module. Click **▶ Simulate** to run it live.
 
 <table>
 <tr>
@@ -148,82 +196,139 @@ Every screenshot below is the complete circuit — full Arduino, every component
 </tr>
 </table>
 
-> **Honest notes.** Code modes are genuinely mixed: some experiments are Text C++, some are Blocks, and Module 03's shared canvas was empty, so it is a rebuild guide with starter code created for learning — labelled as such. Where a fix was made in a copied project (Module 04's LED blocks), the module documents exactly what changed and why. Originals are never altered.
+<details>
+<summary>🔍 <b>Honest notes — click to open</b></summary>
 
-## Level 4 · The Smart Home
+- 🎛️ Code modes are genuinely mixed: some **Text C++**, some **Blocks**.
+- 📭 Module 03's shared canvas was empty → it is a **rebuild guide** with starter code created for learning, labelled as such.
+- 🔧 Module 04's LED blocks were **added in a copy**; the module documents exactly what changed.
+- 🚫 Originals are never altered. Ever.
+
+</details>
+
+## 🏠 Level 4 · The Smart Home
 
 <div align="center">
 
 <a href="04-integrated-projects/smart-home-monitoring-system/README.md"><img src="04-integrated-projects/smart-home-monitoring-system/circuit.png" width="760" alt="Multi-Sensor Smart Home Monitoring System — complete circuit"></a>
 
-**[Read the project](04-integrated-projects/smart-home-monitoring-system/README.md)** &nbsp;·&nbsp; **[▶ Simulate it live](https://www.tinkercad.com/things/j2nBKdFDOFA-multi-sensor-smart-home-monitoring-system?sharecode=1d7zg58IcJM6XY9qPIFBYHqIAecliBQyu4PtRoV5OdU)** &nbsp;·&nbsp; <code>Blocks</code>
+**[📖 Read the project](04-integrated-projects/smart-home-monitoring-system/README.md)** &nbsp;·&nbsp; **[▶ Simulate it live](https://www.tinkercad.com/things/j2nBKdFDOFA-multi-sensor-smart-home-monitoring-system?sharecode=1d7zg58IcJM6XY9qPIFBYHqIAecliBQyu4PtRoV5OdU)** &nbsp;·&nbsp; <code>Blocks</code>
 
 </div>
 
-Five subsystems, each one a module you already built:
+```mermaid
+flowchart LR
+    LDR["🌗 LDR<br/>dark outside?"] --> OR{"💡 LED ON if<br/>dark OR motion"}
+    PIR["👁️ PIR<br/>someone moving?"] --> OR
+    GAS["🌫️ Gas sensor<br/>reading"] --> SERVO{"🚪 Servo door<br/>gas high = open 90°"}
+    LCD["🖥️ LCD greets you<br/>Hey · Aayushi Kumari"]
+    style OR fill:#0b2a52,stroke:#39c2d7,color:#ffffff
+    style SERVO fill:#1256a0,stroke:#7ee0f2,color:#ffffff
+    style LDR fill:#e8f6fa,stroke:#39c2d7,color:#0b2a52
+    style PIR fill:#e8f6fa,stroke:#39c2d7,color:#0b2a52
+    style GAS fill:#d7f1fa,stroke:#1256a0,color:#0b2a52
+    style LCD fill:#d7f1fa,stroke:#1256a0,color:#0b2a52
+```
 
-| Subsystem | Built in | Role |
+| Subsystem | You built it in | Job |
 |---|---|---|
-| Automatic lighting | Module 07 · LDR | Responds to darkness |
-| Motion detection | Module 08 · PIR | Detects movement |
-| Gas monitoring | Module 05 · MQ-2 | Watches gas/smoke readings |
-| Door simulation | Modules 04 + 06 · Servo | Opens and closes on sensor input |
-| Status display | Module 10 · LCD | Shows system state |
+| 🌗 Auto lighting | Module 07 · LDR | Reacts to darkness |
+| 👁️ Motion detection | Module 08 · PIR | Spots movement |
+| 🌫️ Gas monitoring | Module 05 · MQ-2 | Watches gas readings |
+| 🚪 Servo door | Module 04 · Servo | Opens on sensor input |
+| 🖥️ LCD display | Module 10 · LCD | Greets: **Hey / Aayushi Kumari** |
 
-It also contains a real shared-pin bug — two checks writing the same output pin, one silently overwriting the other. The project page shows the original blocks, explains the bug, and gives the fixed-logic code.
+- 💡 Indicator logic = **dark OR motion** → LED on. Traced step by step in the project page.
+- 🔜 Next upgrade: live sensor values on the LCD.
+- ⚠️ Educational Tinkercad simulation only — **not** a certified home security system.
 
-> ⚠️ Educational Tinkercad simulation only — **not** a certified home security system.
+## 🎮 Practice — play to learn
 
-## Practice
+- 🎯 [Interactive website](docs/index.html) — quizzes with instant explanations
+- 🕵️ Circuit Detective · 🔮 Predict the Output · 📌 Pin matching · 🔎 Search
+- 📈 Progress saved in your browser — this device only, no fake sync
 
-The [interactive website](docs/index.html) turns the course into something you play: MCQ quizzes with instant explanations, Circuit Detective, Predict the Output, pin-matching, search, and progress tracking stored in your browser (this device only — no account, no fake sync).
+<details>
+<summary>❓ <b>60-second quiz teaser — think first, then click</b></summary>
 
-Prefer reading? Same material in [06-practice-and-challenges](06-practice-and-challenges/README.md): [MCQs](06-practice-and-challenges/mcqs.md) · [Circuit puzzles](06-practice-and-challenges/circuit-puzzles.md) · [Debugging](06-practice-and-challenges/debugging-challenges.md) · [Modifications](06-practice-and-challenges/modification-challenges.md).
+**Q1.** LED on pin 11, code says `digitalWrite(10, HIGH)`. What happens?
+- A) LED glows · B) Nothing · C) Arduino resets
 
-## Resources
+**Q2.** LDR reading drops from 800 to 200. Brighter or darker?
 
-- [Official documentation](07-learning-resources/official-documentation.md) — Arduino references first
-- [Copyable AI tutor prompts](07-learning-resources/ai-learning-prompts.md) — learn any component step by step
-- [YouTube learning library](07-learning-resources/youtube-resources.md) — curated per module; only verified links listed
+**Q3.** Potentiometer gives 0–1023, PWM needs 0–255. Which function converts?
 
-## Repository map
+<details>
+<summary>✅ Answers</summary>
+
+- **Q1: B** — wrong pin, LED never gets power. This exact bug lives in Module 02.
+- **Q2: Darker** — less light, lower reading, street light turns ON (Module 07).
+- **Q3: `map()`** — Module 11 maps 0–1023 → 30–255.
+
+</details>
+</details>
+
+- 📝 Reading version: [MCQs](06-practice-and-challenges/mcqs.md) · [Circuit puzzles](06-practice-and-challenges/circuit-puzzles.md) · [Debugging](06-practice-and-challenges/debugging-challenges.md) · [Modifications](06-practice-and-challenges/modification-challenges.md)
+
+## ✅ Your progress checklist
+
+- [ ] 🌱 Level 0 — I can explain voltage, current, resistance
+- [ ] 🧪 Level 1 — all 11 components wired and simulated
+- [ ] 💻 Level 2 — I write `setup()` / `loop()` without copying
+- [ ] 🔗 Level 3 — two sensors working together
+- [ ] 🏠 Level 4 — Smart Home understood end to end
+- [ ] 🏆 Level 5 — my blocks translated to C++
+
+## 📚 Resources
+
+- 📖 [Official documentation](07-learning-resources/official-documentation.md) — Arduino references first
+- 🤖 [Copyable AI tutor prompts](07-learning-resources/ai-learning-prompts.md) — learn any component step by step
+- 🎬 [YouTube learning library](07-learning-resources/youtube-resources.md) — only verified links listed
+
+<details>
+<summary>🗂️ <b>Repository map — click to open</b></summary>
 
 ```
-00-getting-started/          Level 0 — electronics, Uno, breadboard, Tinkercad
-01-component-laboratory/     Level 1 — 11 modules: circuit, copyable code, quiz
-02-arduino-programming/      Level 2 — core functions, I/O, PWM, serial
-03-circuit-integration/      Level 3 — combining components
-04-integrated-projects/      Level 4 — Multi-Sensor Smart Home
-05-blocks-to-cpp/            Level 5 — side-by-side conversion
-06-practice-and-challenges/  MCQs, puzzles, debugging, modifications
-07-learning-resources/       Official docs, AI prompts, videos
-docs/                        Interactive website (GitHub Pages)
-assets/                      Banner and diagrams
+00-getting-started/          🌱 Level 0 — electronics, Uno, breadboard, Tinkercad
+01-component-laboratory/     🧪 Level 1 — 11 modules: circuit, copyable code, quiz
+02-arduino-programming/      💻 Level 2 — core functions, I/O, PWM, serial
+03-circuit-integration/      🔗 Level 3 — combining components
+04-integrated-projects/      🏠 Level 4 — Multi-Sensor Smart Home
+05-blocks-to-cpp/            🏆 Level 5 — side-by-side conversion
+06-practice-and-challenges/  🎮 MCQs, puzzles, debugging, modifications
+07-learning-resources/       📚 Official docs, AI prompts, videos
+docs/                        🌐 Interactive website (GitHub Pages)
+assets/                      🎨 Banner and diagrams
 ```
 
-## Contributing
+</details>
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Corrections with evidence — a reproduced simulation, a datasheet, a screenshot — are especially welcome. Found a bug in a circuit? That is a contribution, not an embarrassment. This repository keeps its bugs visible.
+## 🤝 Contributing
 
-## Author & attribution
+- 👀 See [CONTRIBUTING.md](CONTRIBUTING.md)
+- 🔬 Corrections with evidence win: a simulation, a datasheet, a screenshot
+- 🐛 Found a bug in a circuit? That is a contribution, not an embarrassment
 
-Created by **Aayushi** ([@aayushijawla1-dev](https://github.com/aayushijawla1-dev)) as a documented journey from zero electronics upward.
+## ✍️ Author & attribution
 
-- **Her work:** the Tinkercad experiments and simulations linked throughout.
-- **AI-assisted:** documentation, explanations, quizzes, website — verified against her actual circuits.
-- **External:** official Arduino documentation and linked videos belong to their creators.
-- Resistor values and a few wire endpoints were not readable in captures and are marked as such — never invented.
+- 👩‍💻 Created by **Aayushi** ([@aayushijawla1-dev](https://github.com/aayushijawla1-dev))
+- 🧪 **Her work:** the Tinkercad experiments linked throughout
+- 🤖 **AI-assisted:** documentation, quizzes, website — verified against her actual circuits
+- 🌐 **External:** Arduino docs and linked videos belong to their creators
+- 🔍 Unreadable resistor values / wire ends are marked as such — never invented
 
-## License
+## 📜 License
 
-Final license is Aayushi's choice. A draft MIT text for code is in [LICENSE-MIT-DRAFT.md](LICENSE-MIT-DRAFT.md); documentation licensing is still to be decided. Third-party materials keep their own licenses.
+- ⚖️ Final license is Aayushi's choice
+- 📄 Draft MIT text for code: [LICENSE-MIT-DRAFT.md](LICENSE-MIT-DRAFT.md)
+- 📚 Documentation licensing still to be decided
 
 ---
 
 <div align="center">
 
-**Zero is not a disadvantage. Zero is the starting line.**
+### 🚀 Zero is not a disadvantage. Zero is the starting line.
 
-[Start at Level 0](00-getting-started/README.md) · [Component Laboratory](01-component-laboratory/README.md) · [Interactive Website](docs/index.html)
+**[🌱 Start at Level 0](00-getting-started/README.md)** · **[🧪 Component Lab](01-component-laboratory/README.md)** · **[🎮 Interactive Website](docs/index.html)**
 
 </div>
