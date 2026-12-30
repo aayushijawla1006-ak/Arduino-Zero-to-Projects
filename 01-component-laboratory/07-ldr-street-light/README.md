@@ -136,7 +136,9 @@ Add hysteresis: on below 450, off above 580.
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/2KJtifQDAIB-automatic-street-light?sharecode=BLCZkitQMhHuc7x08DI2SQelHLupHMMxCN5PbFjVWTY)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Automatic Street Light with LDR — Block Coding](https://www.youtube.com/watch?v=7AZ7Aky9IWI) — 7:12 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [LDR Value Print in LCD — Street Light System](https://www.youtube.com/watch?v=Ye9Kny545D8) — 10:43 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Automatic Street Light (LDR) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
