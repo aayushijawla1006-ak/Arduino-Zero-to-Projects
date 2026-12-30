@@ -116,3 +116,11 @@ Start simulation. Vary light, trigger PIR, raise gas slider one at a time. Predi
 - [ ] I can trace each subsystem from sensor to output.
 - [ ] I can explain why pin 2 ends up as dark-OR-motion, and how the earlier else-write broke it.
 - [ ] I know why this must never be claimed as a real security system.
+
+## 🎬 Watch — automation, door, gas, PIR, LCD
+- 🎬 **Watch:** ▶ [IR Remote Control Home Automation](https://www.youtube.com/watch?v=mofAv6-2e08) — 13:58 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Automatic Door Closer — Arduino Door](https://www.youtube.com/watch?v=Qu1hliS0Qv0) — 11:49 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Gas Sensor — Gas Leakage Detector](https://www.youtube.com/watch?v=dHBh7_6NGBE) — 9:16 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [PIR Motion Sensor Tutorial](https://www.youtube.com/watch?v=PHpY_2R8O08) — 7:34 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Print Your Name in LCD — Text Coding](https://www.youtube.com/watch?v=JkEP_0k0-MI) — 10:48 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
