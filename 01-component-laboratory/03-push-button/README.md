@@ -1,82 +1,102 @@
-# 03 · Push Button Controlling LED — Rebuild Module
+# 03 · Push Button Controlling LED
 
-**Difficulty:** Beginner · **Estimated time:** ~40 minutes *(estimate)* · **Level 1 — Component Laboratory**
+**Difficulty:** Beginner · **Estimated time:** ~40 minutes *(estimate)* · **Level 1 — Component Laboratory** · **Code:** Blocks
 
 ← [Previous](../02-dc-motor/README.md) · [All modules](../README.md) · [Next →](../04-servo-motor/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
+- Explain what a push button does and where it is used.
+- Identify its pins and wire it safely with a pull-down resistor.
 - Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Spot why a program without a `forever` loop runs only once — and fix it.
 
 ## A · Introduction
-A push button is the simplest input: a human decision turned into HIGH or LOW. Every keypad, doorbell and game controller starts here.
+- 🔘 A push button is the simplest input: a human decision turned into **HIGH** or **LOW**.
+- 🎮 Every keypad, doorbell and game controller starts here.
+- 💡 In Aayushi's build, your finger decides: **press = LED ON, release = LED OFF**.
 
 ## B · Internal working
-Pressing bridges two contacts. A pull-down (or pull-up) resistor gives the pin a defined resting level so it never 'floats' and reads random values.
+- Pressing bridges two contacts inside the button.
+- A **pull-down resistor** gives the input pin a defined resting level (LOW), so it never "floats" and reads random values.
+- Press → pin connects to 5 V → reads **HIGH (1)**. Release → pull-down wins → reads **LOW (0)**.
 
 ## C · Component identification
-- 4 legs — opposite pairs connect when pressed
-- One side → 5 V (or GND), other side → input pin + resistor to GND (pull-down)
+- 🔘 Push button: 4 legs — opposite pairs connect when pressed.
+- 💡 Red LED: anode (+) is the longer leg; cathode (−) goes toward GND through a resistor.
+- 🧱 2 × 1 kΩ resistors — one protects the LED, one is the button's pull-down.
+- 🎛️ Arduino Uno R3 — no breadboard in this build; everything wires straight to the board.
 
-## D · Circuit connections — rebuild starter
-<a href="starter-circuit.svg"><img src="starter-circuit.svg" width="100%" alt="Rebuild starter diagram: push button to pin 2 with 10 kΩ pull-down to GND, LED with resistor to pin 8 — press = LED on"></a>
+## D · Circuit connections — Aayushi's build
+<a href="circuit.png"><img src="circuit.png" width="100%" alt="Push Button + LED — complete circuit: Arduino Uno, red LED on pin 12, push button on pin 10, two 1 kΩ resistors, all wires visible"></a>
 
-> 🎨 **This is a starter diagram, not a screenshot** — it shows the circuit *you* are about to build.
+| Part | Connection | Why |
+|---|---|---|
+| 💡 LED anode (+) | **D12** | Arduino switches the LED from pin 12 |
+| 💡 LED cathode (−) | 1 kΩ resistor → **GND** | Resistor limits LED current |
+| 🔘 Push button | **5 V** → button → **D10** | Press sends 5 V (HIGH) into pin 10 |
+| 🧱 Pull-down | 1 kΩ from **D10** side → **GND** | Resting state stays LOW, never floating |
 
-- 🔘 Button: one side → **5 V**, other side → **pin 2**, with a **10 kΩ pull-down** resistor from pin 2 to **GND**
-- 💡 LED: **pin 8** → resistor → LED anode (+); LED cathode (−) → **GND**
-- ⚡ Logic: **press = pin 2 HIGH = LED ON** · release = LOW = LED OFF
-- ⚠️ Verified status: the shared Tinkercad canvas for this project is **empty** — 'No programmable components in this circuit.' There is no button, LED or code to document yet. This module is therefore a **rebuild-from-scratch guide**, not a completed experiment.
+- ⚡ Logic: **press = pin 10 HIGH = LED ON** · **release = pin 10 LOW = LED OFF**
+- ✅ Verified build: Uno, red LED, push button, 2 × 1 kΩ, no breadboard.
 
-<details><summary>📭 Evidence — the shared canvas as received (empty)</summary>
+<details><summary>🎨 Extra help — starter diagram (different pins, same idea)</summary>
 
-<a href="circuit.png"><img src="circuit.png" width="100%" alt="The shared Tinkercad canvas — genuinely empty, nothing built yet"></a>
+<a href="starter-circuit.svg"><img src="starter-circuit.svg" width="100%" alt="Starter diagram: push button with pull-down resistor, LED with resistor — press = LED on"></a>
 
-`circuit.png` is kept as honest evidence of the empty canvas — it is **not** the circuit to build. Build the starter diagram above instead.
+This animated diagram was made earlier as a learning aid. It uses different pin numbers (button pin 2, LED pin 8) — Aayushi's actual build above uses **button D10, LED D12**. Follow the screenshot for her circuit.
 </details>
 
 ## E · Code — copy it, run it, change it
 
-> ⚠️ **Honest status:** the shared project canvas is empty — no circuit, no blocks, no code. Everything below was **created for learning; it is not present in the shared project.** Build it yourself; that is the module.
+**Aayushi's blocks, exactly as built:**
 
-**Block recipe (build these blocks in Tinkercad):**
+<a href="blocks.png"><img src="blocks.png" width="100%" alt="Blocks: set button to read digital pin 10; if button = 1 then set pin 12 HIGH else set pin 12 LOW"></a>
+
+1. `set button to read digital pin 10`
+2. `if button = 1 then set pin 12 to HIGH`
+3. `else set pin 12 to LOW`
+
+> 🐛 **Honest teaching point — no `forever` loop:** as built, these blocks sit outside any loop, so the program checks the button **once** when the simulation starts and then stops. Press the button after that and nothing changes. This is one of the most common beginner bugs in all of Arduino — and spotting it here means you'll never ship it again.
+
+**Fixed version — wrap it in `forever` (labelled fix, not in her original blocks):**
 
 1. `forever`
-2. &nbsp;&nbsp;`if` **read digital pin 2** `= 1` → **set pin 8 to HIGH**
-3. &nbsp;&nbsp;`else` → **set pin 8 to LOW**
+2. &nbsp;&nbsp;`set button to read digital pin 10`
+3. &nbsp;&nbsp;`if button = 1 then set pin 12 to HIGH else set pin 12 to LOW`
 
-**Equivalent copyable code (created for learning):**
+**Equivalent copyable code (fixed version, with the loop):**
 
 ```cpp
-// Starter code created for this rebuild module.
-// It is NOT present in the shared (empty) project.
-const int buttonPin = 2;
-const int ledPin = 8;
+// Equivalent of Aayushi's blocks, with the forever/loop fix added.
+const int buttonPin = 10;
+const int ledPin = 12;
 
 void setup() {
   pinMode(buttonPin, INPUT);
   pinMode(ledPin, OUTPUT);
 }
 
-void loop() {
+void loop() {  // <-- the loop her blocks are missing
   int buttonState = digitalRead(buttonPin);
-  digitalWrite(ledPin, buttonState);
+  if (buttonState == HIGH) {
+    digitalWrite(ledPin, HIGH);
+  } else {
+    digitalWrite(ledPin, LOW);
+  }
 }
 ```
 
-Wire it as described in Section D (button → pin 2 with 10 kΩ pull-down to GND; LED + resistor → pin 8), then press = on, release = off.
-
 ## F · How to test
-Open the [Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM) and press **Start Simulation**. After rebuilding: LED follows your finger — press = on, release = off.
+- ▶️ Open the [Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM) and press **Start Simulation**.
+- 🔍 First, test it **as built**: the LED state is decided once at start. Pressing later does nothing — that's the missing-loop bug, live.
+- 🔧 Then add the `forever` block around everything and restart: now **press = on, release = off**, every time.
 
 ## G · Troubleshooting — five classic mistakes
-1. LED flickers untouched — floating input, no pull-down/pull-up resistor.
-2. LED always on — button wired across the always-connected leg pair.
-3. Press does nothing — input pin in code ≠ wired pin.
-4. LED inverted — pull-up wiring reads LOW when pressed; invert logic.
-5. Button works once — code not in `loop()`.
+1. **Button works only once (or not at all)** — code not inside `forever` / `loop()`. ← *this module's real bug*
+2. LED flickers untouched — floating input, no pull-down/pull-up resistor.
+3. LED always on — button wired across the always-connected leg pair.
+4. Press does nothing — input pin in code ≠ wired pin (here: button **D10**, LED **D12**).
+5. LED inverted — pull-up wiring reads LOW when pressed; invert the condition.
 
 ## H · Knowledge check
 
@@ -102,7 +122,7 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-pus
 **B** — Resting state = LOW; press = HIGH.
 </details>
 
-**MCQ 3. `digitalRead(2)` returns…**
+**MCQ 3. `digitalRead(10)` returns…**
 - A. 0–1023
 - B. HIGH or LOW
 - C. Voltage
@@ -113,11 +133,11 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-pus
 **B** — Digital inputs are two-state.
 </details>
 
-**Think 1. Why document an empty project instead of hiding it?**
+**Think 1. The blocks look correct, yet the button stops responding. Why?**
 
 <details><summary>Answer</summary>
 
-Honest portfolios show gaps and rebuilds; claiming a finished experiment that does not exist would be fabrication.
+No `forever` loop: the check runs once at start. Wrap the blocks in `forever` (or the code in `loop()`) so the button is read continuously.
 </details>
 
 **Think 2. Pull-up vs pull-down: what changes in code?**
@@ -127,19 +147,21 @@ Honest portfolios show gaps and rebuilds; claiming a finished experiment that do
 Pressed level flips (LOW vs HIGH), so the condition inverts.
 </details>
 
-**Debugging challenge. Your rebuilt LED turns ON when released and OFF when pressed. Cause?**
+**Debugging challenge. Your LED turns ON when released and OFF when pressed. Cause?**
 
 <details><summary>Answer</summary>
 
-Pull-up wiring (or inverted condition). Swap the condition or the resistor side — then note which you chose.
+Pull-up wiring (or an inverted condition). Swap the condition or the resistor side — then note which you chose.
 </details>
 
 ## I · Mini challenge
-Rebuild it, screenshot circuit + code, and replace this module's placeholder images with your verified build.
+- 🔧 Add the `forever` loop and prove press = on, release = off.
+- 🚀 Stretch: make it a **toggle** — one press = on, next press = off (the LED must remember its state).
 
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
+- [digitalRead() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalread/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
 - 🎬 **Watch:** ▶ [Push Button Control LED — Block Coding](https://www.youtube.com/watch?v=HB9fo06zjM4) — 7:30 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [Push Button LED — Code](https://www.youtube.com/watch?v=zQWgQ7_mTmQ) — 5:15 · EAZYTRONIC
@@ -149,6 +171,7 @@ Rebuild it, screenshot circuit + code, and replace this module's placeholder ima
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
+- [ ] I found the missing-`forever` bug and fixed it.
 - [ ] I answered the knowledge check.
 - [ ] I attempted the mini challenge.
 
