@@ -5,10 +5,9 @@
 ← [Previous](../04-servo-motor/README.md) · [All modules](../README.md) · [Next →](../06-ultrasonic-sensor/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Explain how the MQ-2's resistance change becomes a 0–1023 reading on A0.
+- Record a clean-air baseline before choosing any threshold.
+- State why simulation numbers are not ppm and not a safety reading.
 
 ## A · Introduction
 The MQ-2 senses combustible gases and smoke. It is the nose of this course: gas alarms, kitchen safety, air-quality monitors.
@@ -76,70 +75,21 @@ void loop() {
 ```
 
 ## F · How to test
-Open the [Tinkercad simulation](https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU) and press **Start Simulation**. Start simulation, open Serial Monitor, change the gas concentration slider in Tinkercad and watch numbers move.
+Open the [Tinkercad simulation](https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU) and press **Start Simulation**, open Serial Monitor, change the gas concentration slider in Tinkercad and watch numbers move.
 
 ## G · Troubleshooting — five classic mistakes
 1. Readings never change — analog wire not on A0, or slider untouched.
 2. Readings jump wildly — loose GND/divider connection.
-3. Alarm never triggers — there is no threshold code yet; that is Module 12 territory.
+3. Alarm never triggers — there is no threshold code yet; that arrives in the Level 4 Smart Home.
 4. Real sensor reads nonsense at first — MQ-2 needs warm-up.
 5. Treating sim numbers as real ppm — they are uncalibrated; never claim safety readings.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. MQ-2 output here is read as…**
-- A. Digital HIGH/LOW
-- B. Analog 0–1023
-- C. PWM
-- D. Serial text
-
-<details><summary>Answer</summary>
-
-**B** — `read A0` gives a 10-bit value.
-</details>
-
-**MCQ 2. Before setting an alarm threshold you should first…**
-- A. Guess 500
-- B. Observe clean-air baseline readings
-- C. Add a buzzer
-- D. Use delay
-
-<details><summary>Answer</summary>
-
-**B** — Thresholds come from measured baselines.
-</details>
-
-**MCQ 3. This project currently has…**
-- A. A buzzer alarm
-- B. Raw serial readings only
-- C. LCD display
-- D. Servo door
-
-<details><summary>Answer</summary>
-
-**B** — Verified: print only.
-</details>
-
-**Think 1. Why is raw-readings-first good engineering?**
-
-<details><summary>Answer</summary>
-
-You learn the sensor's normal range before deciding what 'danger' means numerically.
-</details>
-
-**Think 2. Why must this never be sold as a real gas alarm?**
-
-<details><summary>Answer</summary>
-
-Uncalibrated simulation, no certified sensing, no fail-safe design.
-</details>
-
-**Debugging challenge. Serial shows values but nothing warns you at high gas. Bug or missing feature?**
-
-<details><summary>Answer</summary>
-
-Missing feature: no comparison/threshold block exists yet. Add `if gas > threshold`.
-</details>
+- [ ] Open Serial Monitor, move the gas slider, and record the lowest (clean-air) and highest readings you see.
+- [ ] Confirm the original blocks only print — no threshold, LED or alarm fires at any value.
+- [ ] Pick a threshold from your recorded baseline (not from thin air) and justify it in one sentence.
 
 ## I · Mini challenge
 Record clean-air baseline, then add an LED that lights above a threshold you justify from your readings.
@@ -147,17 +97,17 @@ Record clean-air baseline, then add an LED that lights above a threshold you jus
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
-- [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
+- [analogRead() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogread/)
 - 🎬 **Watch:** ▶ [Gas & Smoke Detector — Block Coding](https://www.youtube.com/watch?v=ddQUlrxESEU) — 5:42 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [Gas Detector with Gas Sensor & LED — Block Coding](https://www.youtube.com/watch?v=cHQgAc_J-u8) — 8:58 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [Gas Sensor — Gas Leakage Detector](https://www.youtube.com/watch?v=dHBh7_6NGBE) — 9:16 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain Gas and Smoke Detector (MQ-2) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain Gas and Smoke Detector (MQ-2) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../04-servo-motor/README.md) · [Next →](../06-ultrasonic-sensor/README.md)
