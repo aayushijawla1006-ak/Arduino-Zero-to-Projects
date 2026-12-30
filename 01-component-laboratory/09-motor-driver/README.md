@@ -132,7 +132,9 @@ Add PWM speed ramp-up before each direction change.
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/9Fk9RTF3Q6W-dc-motor-with-driver?sharecode=_yC8glXyuCV6Zn2tUB0BuiD0u3QUlbwtyVOKKrVEC14)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [DC Motor Control with L293D Driver IC — Block Coding](https://www.youtube.com/watch?v=KTEZGv4A0ZY) — 7:23 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Arduino Car Control with L293D — Block Coding](https://www.youtube.com/watch?v=4EXVWAPThxc) — 11:14 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain DC Motor with Motor Driver (L293D) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
