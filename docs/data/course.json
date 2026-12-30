@@ -1,0 +1,721 @@
+{
+ "title": "ARDUINO: ZERO TO PROJECTS",
+ "tagline": "From Your First LED to Building Intelligent Electronic Systems.",
+ "levels": [
+  {
+   "n": 0,
+   "name": "Electronics Basics"
+  },
+  {
+   "n": 1,
+   "name": "Component Laboratory"
+  },
+  {
+   "n": 2,
+   "name": "Arduino Programming"
+  },
+  {
+   "n": 3,
+   "name": "Circuit Integration"
+  },
+  {
+   "n": 4,
+   "name": "Smart Home Project"
+  },
+  {
+   "n": 5,
+   "name": "Blocks to C++"
+  }
+ ],
+ "modules": [
+  {
+   "id": 1,
+   "slug": "01-led-blinking",
+   "title": "LED Blinking \u2014 Three Colours, Three Speeds",
+   "difficulty": "Beginner",
+   "minutes": 30,
+   "link": "https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8",
+   "doc": "../01-component-laboratory/01-led-blinking/README.md",
+   "summary": "An LED (light-emitting diode) turns electrical energy into light. It is the simplest output device: Arduino decides, LED shows. Indicators, traffic lights and s",
+   "quiz": [
+    {
+     "q": "Why does an LED need a series resistor on 5 V?",
+     "options": [
+      "To make it blink",
+      "To limit current",
+      "To change colour",
+      "To store charge"
+     ],
+     "answer": 1,
+     "why": "An LED does not limit its own current; the resistor does."
+    },
+    {
+     "q": "In this project, which colour blinks fastest?",
+     "options": [
+      "Green",
+      "Red",
+      "Yellow",
+      "All equal"
+     ],
+     "answer": 2,
+     "why": "Yellow uses 100 ms delays, the shortest."
+    },
+    {
+     "q": "`pinMode(8, OUTPUT)` means\u2026",
+     "options": [
+      "Pin 8 reads a sensor",
+      "Pin 8 can drive an LED",
+      "Pin 8 is ground",
+      "Pin 8 is analog"
+     ],
+     "answer": 1,
+     "why": "OUTPUT pins supply HIGH/LOW signals."
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "slug": "02-dc-motor",
+   "title": "DC Motor \u2014 Spin and Reverse",
+   "difficulty": "Beginner",
+   "minutes": 35,
+   "link": "https://www.tinkercad.com/things/9MhzYprteAd-dc-motor?sharecode=v2_8fbj4tpFE5uawecLwHA-XuEwqtA1vglFN89tf8ko",
+   "doc": "../01-component-laboratory/02-dc-motor/README.md",
+   "summary": "A DC motor converts electrical energy into rotation: fans, wheels, pumps. Unlike an LED it is a hungry, inductive load \u2014 which is why Module 09 exists.",
+   "quiz": [
+    {
+     "q": "Reversing a DC motor requires\u2026",
+     "options": [
+      "More voltage",
+      "Reversing current direction",
+      "A bigger resistor",
+      "PWM only"
+     ],
+     "answer": 1,
+     "why": "Torque direction follows current direction."
+    },
+    {
+     "q": "Why is driving a motor directly from Arduino pins risky in real life?",
+     "options": [
+      "Motors are loud",
+      "Current draw can exceed pin limits",
+      "Motors need AC",
+      "Pins are analog"
+     ],
+     "answer": 1,
+     "why": "A pin supplies ~20 mA safely; motors want far more."
+    },
+    {
+     "q": "IN1=HIGH, IN2=LOW vs IN1=LOW, IN2=HIGH gives\u2026",
+     "options": [
+      "Same direction",
+      "Opposite directions",
+      "Motor off",
+      "Short circuit"
+     ],
+     "answer": 1,
+     "why": "Opposite polarity, opposite spin."
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "slug": "03-push-button",
+   "title": "Push Button Controlling LED \u2014 Rebuild Module",
+   "difficulty": "Beginner",
+   "minutes": 40,
+   "link": "https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM",
+   "doc": "../01-component-laboratory/03-push-button/README.md",
+   "summary": "A push button is the simplest input: a human decision turned into HIGH or LOW. Every keypad, doorbell and game controller starts here.",
+   "quiz": [
+    {
+     "q": "A floating input pin reads\u2026",
+     "options": [
+      "Always LOW",
+      "Always HIGH",
+      "Random values",
+      "0 V exactly"
+     ],
+     "answer": 2,
+     "why": "Nothing defines its voltage, so noise decides."
+    },
+    {
+     "q": "A pull-down resistor connects the input pin to\u2026",
+     "options": [
+      "5 V",
+      "GND",
+      "The LED",
+      "A0"
+     ],
+     "answer": 1,
+     "why": "Resting state = LOW; press = HIGH."
+    },
+    {
+     "q": "`digitalRead(2)` returns\u2026",
+     "options": [
+      "0\u20131023",
+      "HIGH or LOW",
+      "Voltage",
+      "PWM"
+     ],
+     "answer": 1,
+     "why": "Digital inputs are two-state."
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "slug": "04-servo-motor",
+   "title": "Servo Motor with Push Button",
+   "difficulty": "Beginner+",
+   "minutes": 45,
+   "link": "https://www.tinkercad.com/things/7g9gTDh792z-push-button-control-servo-motor?sharecode=Bvehz_KyLVzI-nZ3MJEePe3XZKw1NDKdzmXeo9qhoE8",
+   "doc": "../01-component-laboratory/04-servo-motor/README.md",
+   "summary": "A servo moves to a commanded angle and holds it \u2014 robot arms, door locks, steering. It contains a motor, gears and control electronics in one package.",
+   "quiz": [
+    {
+     "q": "A servo is commanded by\u2026",
+     "options": [
+      "Voltage level",
+      "Pulse width",
+      "Resistance",
+      "Current direction"
+     ],
+     "answer": 1,
+     "why": "Pulse width encodes target angle."
+    },
+    {
+     "q": "In this project the button is read on pin\u2026",
+     "options": [
+      "6",
+      "9",
+      "3",
+      "A0"
+     ],
+     "answer": 2,
+     "why": "Blocks read pin 3."
+    },
+    {
+     "q": "Servo at 90\u00b0 means\u2026",
+     "options": [
+      "Full speed",
+      "Middle position",
+      "Off",
+      "Reversed"
+     ],
+     "answer": 1,
+     "why": "90\u00b0 is mid-travel."
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "slug": "05-gas-sensor",
+   "title": "Gas and Smoke Detector (MQ-2) \u2014 Raw Readings",
+   "difficulty": "Beginner+",
+   "minutes": 40,
+   "link": "https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU",
+   "doc": "../01-component-laboratory/05-gas-sensor/README.md",
+   "summary": "The MQ-2 senses combustible gases and smoke. It is the nose of this course: gas alarms, kitchen safety, air-quality monitors.",
+   "quiz": [
+    {
+     "q": "MQ-2 output here is read as\u2026",
+     "options": [
+      "Digital HIGH/LOW",
+      "Analog 0\u20131023",
+      "PWM",
+      "Serial text"
+     ],
+     "answer": 1,
+     "why": "`read A0` gives a 10-bit value."
+    },
+    {
+     "q": "Before setting an alarm threshold you should first\u2026",
+     "options": [
+      "Guess 500",
+      "Observe clean-air baseline readings",
+      "Add a buzzer",
+      "Use delay"
+     ],
+     "answer": 1,
+     "why": "Thresholds come from measured baselines."
+    },
+    {
+     "q": "This project currently has\u2026",
+     "options": [
+      "A buzzer alarm",
+      "Raw serial readings only",
+      "LCD display",
+      "Servo door"
+     ],
+     "answer": 1,
+     "why": "Verified: print only."
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "slug": "06-ultrasonic-sensor",
+   "title": "Ultrasonic Distance Measurement (HC-SR04)",
+   "difficulty": "Intermediate",
+   "minutes": 50,
+   "link": "https://www.tinkercad.com/things/82whhRoqQiM-ultrasonic-sensor-for-distance-measurement?sharecode=F7NSRG3mrbBu8qKsrM5OC2usXAXIdIgYpBBk6BW0lQc",
+   "doc": "../01-component-laboratory/06-ultrasonic-sensor/README.md",
+   "summary": "The HC-SR04 measures distance with sound: parking sensors, robot obstacle avoidance, liquid levels.",
+   "quiz": [
+    {
+     "q": "Echo pulse length represents\u2026",
+     "options": [
+      "Voltage",
+      "Round-trip time of sound",
+      "Resistance",
+      "Angle"
+     ],
+     "answer": 1,
+     "why": "Longer time = farther object."
+    },
+    {
+     "q": "Trig and Echo in this build are\u2026",
+     "options": [
+      "D8/D9",
+      "D9/D8",
+      "A0/A1",
+      "D11/D9"
+     ],
+     "answer": 1,
+     "why": "Trig D9, Echo D8 (verified)."
+    },
+    {
+     "q": "`duration/58.0` gives distance in\u2026",
+     "options": [
+      "Metres",
+      "Centimetres",
+      "Inches",
+      "Seconds"
+     ],
+     "answer": 1,
+     "why": "Standard HC-SR04 conversion."
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "slug": "07-ldr-street-light",
+   "title": "Automatic Street Light (LDR)",
+   "difficulty": "Beginner+",
+   "minutes": 40,
+   "link": "https://www.tinkercad.com/things/2KJtifQDAIB-automatic-street-light?sharecode=BLCZkitQMhHuc7x08DI2SQelHLupHMMxCN5PbFjVWTY",
+   "doc": "../01-component-laboratory/07-ldr-street-light/README.md",
+   "summary": "An LDR (light-dependent resistor / photoresistor) senses brightness. Street lights that switch themselves on at dusk are this exact circuit at city scale.",
+   "quiz": [
+    {
+     "q": "In darkness, LDR resistance\u2026",
+     "options": [
+      "Falls",
+      "Rises",
+      "Vanishes",
+      "Becomes capacitance"
+     ],
+     "answer": 1,
+     "why": "Less light, higher resistance."
+    },
+    {
+     "q": "Threshold in this code is\u2026",
+     "options": [
+      "255",
+      "512",
+      "1023",
+      "100"
+     ],
+     "answer": 1,
+     "why": "Verified: \u2264512 turns LED on."
+    },
+    {
+     "q": "A0 reading is\u2026",
+     "options": [
+      "HIGH/LOW",
+      "0\u20131023",
+      "0\u2013255",
+      "Degrees"
+     ],
+     "answer": 1,
+     "why": "10-bit analog input."
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "slug": "08-pir-sensor",
+   "title": "PIR Motion Detector",
+   "difficulty": "Beginner+",
+   "minutes": 40,
+   "link": "https://www.tinkercad.com/things/bOS6c39B35c-pir-motion-detector?sharecode=eeh51vyMSG_2zV9-SIxnD4GHA1vQ4RrtbO9af8c_RFM",
+   "doc": "../01-component-laboratory/08-pir-sensor/README.md",
+   "summary": "A PIR (passive infrared) sensor detects moving warm bodies \u2014 security lights, automatic doors, occupancy sensing. 'Passive' means it emits nothing; it watches i",
+   "quiz": [
+    {
+     "q": "PIR detects\u2026",
+     "options": [
+      "Sound",
+      "Moving infrared change",
+      "Gas",
+      "Light level"
+     ],
+     "answer": 1,
+     "why": "Warm bodies crossing lens zones."
+    },
+    {
+     "q": "Signal pin in this build\u2026",
+     "options": [
+      "D8",
+      "D9",
+      "D7",
+      "A0"
+     ],
+     "answer": 2,
+     "why": "Verified D7."
+    },
+    {
+     "q": "Green LED on means\u2026",
+     "options": [
+      "No motion",
+      "Motion detected",
+      "Error",
+      "Low battery"
+     ],
+     "answer": 1,
+     "why": "Per verified code."
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "slug": "09-motor-driver",
+   "title": "DC Motor with Motor Driver (L293D)",
+   "difficulty": "Intermediate",
+   "minutes": 55,
+   "link": "https://www.tinkercad.com/things/9Fk9RTF3Q6W-dc-motor-with-driver?sharecode=_yC8glXyuCV6Zn2tUB0BuiD0u3QUlbwtyVOKKrVEC14",
+   "doc": "../01-component-laboratory/09-motor-driver/README.md",
+   "summary": "A motor driver is the muscle between Arduino's brain and a motor: it supplies real current, protects the board, and reverses direction safely. This fixes Module",
+   "quiz": [
+    {
+     "q": "An H-bridge controls\u2026",
+     "options": [
+      "Brightness",
+      "Motor direction",
+      "Distance",
+      "Temperature"
+     ],
+     "answer": 1,
+     "why": "It routes current either way through the motor."
+    },
+    {
+     "q": "Inputs here are\u2026",
+     "options": [
+      "D9/D10",
+      "D6/D7",
+      "A0/A1",
+      "D3/D4"
+     ],
+     "answer": 1,
+     "why": "Verified blocks."
+    },
+    {
+     "q": "Direction changes every\u2026",
+     "options": [
+      "200 ms",
+      "2 s",
+      "10 s",
+      "Never"
+     ],
+     "answer": 1,
+     "why": "Verified wait blocks."
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "slug": "10-lcd-display",
+   "title": "16\u00d72 LCD Display",
+   "difficulty": "Intermediate",
+   "minutes": 50,
+   "link": "https://www.tinkercad.com/things/8t5sepS73Ql-16x2-lcd?sharecode=8Lyty398WOkmm85ypYRC5f9aCBcuI7mwoldIVzOdJiI",
+   "doc": "../01-component-laboratory/10-lcd-display/README.md",
+   "summary": "An LCD is how projects talk back in words: readings, menus, status. 16 characters \u00d7 2 rows, driven by the LiquidCrystal library.",
+   "quiz": [
+    {
+     "q": "`lcd.begin(16,2)` declares\u2026",
+     "options": [
+      "16 pins, 2 volts",
+      "16 columns, 2 rows",
+      "Address 16",
+      "Speed"
+     ],
+     "answer": 1,
+     "why": "Display geometry."
+    },
+    {
+     "q": "RS pin distinguishes\u2026",
+     "options": [
+      "Rows",
+      "Command vs character data",
+      "Red vs green",
+      "Reset"
+     ],
+     "answer": 1,
+     "why": "Register select."
+    },
+    {
+     "q": "Contrast is set by\u2026",
+     "options": [
+      "Code only",
+      "Potentiometer on V0",
+      "Resistor on DB7",
+      "Serial"
+     ],
+     "answer": 1,
+     "why": "Classic beginner trap."
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "slug": "11-potentiometer",
+   "title": "Potentiometer \u2014 Analog Input to PWM Brightness",
+   "difficulty": "Beginner+",
+   "minutes": 40,
+   "link": "https://www.tinkercad.com/things/coaSvLcDpya-potentiometer?sharecode=bS63e0996dqfhQavDdre1leabCL3BpYgq071ovfB5S4",
+   "doc": "../01-component-laboratory/11-potentiometer/README.md",
+   "summary": "A potentiometer is a variable resistor you turn by hand: volume knobs, dimmers, joystick axes. It is the friendliest analog input there is.",
+   "quiz": [
+    {
+     "q": "analogRead range is\u2026",
+     "options": [
+      "0\u2013255",
+      "0\u20131023",
+      "HIGH/LOW",
+      "0\u20135"
+     ],
+     "answer": 1,
+     "why": "10-bit ADC."
+    },
+    {
+     "q": "analogWrite range is\u2026",
+     "options": [
+      "0\u20131023",
+      "0\u2013255",
+      "0\u2013100",
+      "HIGH/LOW"
+     ],
+     "answer": 1,
+     "why": "8-bit PWM duty."
+    },
+    {
+     "q": "`map()` does what?",
+     "options": [
+      "Moves pins",
+      "Rescales a value between ranges",
+      "Draws a map",
+      "Reads serial"
+     ],
+     "answer": 1,
+     "why": "Linear rescaling."
+    }
+   ]
+  }
+ ],
+ "smartHome": {
+  "title": "Multi-Sensor Smart Home Monitoring System",
+  "link": "https://www.tinkercad.com/things/j2nBKdFDOFA-multi-sensor-smart-home-monitoring-system?sharecode=1d7zg58IcJM6XY9qPIFBYHqIAecliBQyu4PtRoV5OdU",
+  "doc": "../04-integrated-projects/smart-home-monitoring-system/README.md"
+ },
+ "guess": [
+  {
+   "clue": "Long leg +, short leg \u2212, needs a resistor, emits light.",
+   "answer": "LED",
+   "why": "Anode/cathode, series resistor, indicator use."
+  },
+  {
+   "clue": "Three pins, middle is wiper, turn it to change voltage.",
+   "answer": "Potentiometer",
+   "why": "Variable divider read on A0 (Module 11)."
+  },
+  {
+   "clue": "Trig and Echo pins, measures with sound.",
+   "answer": "HC-SR04 ultrasonic",
+   "why": "Echo pulse width = round-trip time (Module 06)."
+  },
+  {
+   "clue": "White dome lens, digital HIGH when warm bodies move.",
+   "answer": "PIR sensor",
+   "why": "Passive infrared zones (Module 08)."
+  },
+  {
+   "clue": "Resistance falls as light rises.",
+   "answer": "LDR",
+   "why": "Photoresistor in a divider (Module 07)."
+  }
+ ],
+ "detective": [
+  {
+   "q": "LED wired to pin 9, code writes pin 10. Why is it dark?",
+   "options": [
+    "LED broken",
+    "Pin mismatch between code and circuit",
+    "Voltage too high"
+   ],
+   "answer": 1,
+   "why": "Module 02's real bug."
+  },
+  {
+   "q": "LCD backlight on, no text. First check?",
+   "options": [
+    "Rewrite code",
+    "Contrast potentiometer",
+    "New LCD"
+   ],
+   "answer": 1,
+   "why": "Module 10 classic."
+  },
+  {
+   "q": "Light logic ignored after motion code runs. Cause?",
+   "options": [
+    "Shared output pin overwritten",
+    "LDR broken",
+    "Too much light"
+   ],
+   "answer": 0,
+   "why": "Smart Home pin 2."
+  },
+  {
+   "q": "Distance always 0 on HC-SR04.",
+   "options": [
+    "Trig/Echo swapped",
+    "LED missing",
+    "Delay too long"
+   ],
+   "answer": 0,
+   "why": "Module 06."
+  }
+ ],
+ "predict": [
+  {
+   "code": "digitalWrite(11,HIGH); delay(100); digitalWrite(11,LOW); delay(100);",
+   "q": "LED on pin 11 will\u2026",
+   "options": [
+    "Stay on",
+    "Blink fast",
+    "Stay off"
+   ],
+   "answer": 1,
+   "why": "100 ms on/off in loop."
+  },
+  {
+   "code": "if (ldr <= 512) led=HIGH; else led=LOW;  // ldr=800",
+   "q": "LED state?",
+   "options": [
+    "HIGH",
+    "LOW"
+   ],
+   "answer": 1,
+   "why": "800 > 512, bright."
+  },
+  {
+   "code": "brightness = map(1023,0,1023,30,255);",
+   "q": "brightness = ?",
+   "options": [
+    "30",
+    "255",
+    "1023"
+   ],
+   "answer": 1,
+   "why": "Top of range maps to top."
+  }
+ ],
+ "pins": [
+  {
+   "pin": "HC-SR04 Trig",
+   "fn": "Output pulse starts measurement"
+  },
+  {
+   "pin": "HC-SR04 Echo",
+   "fn": "Input pulse width = distance time"
+  },
+  {
+   "pin": "PIR OUT",
+   "fn": "Digital HIGH on motion"
+  },
+  {
+   "pin": "Potentiometer wiper",
+   "fn": "Variable voltage to A0"
+  },
+  {
+   "pin": "LCD RS",
+   "fn": "Command vs character select"
+  },
+  {
+   "pin": "Servo signal",
+   "fn": "PWM pulse width = angle"
+  }
+ ],
+ "trouble": [
+  {
+   "k": "LED does not glow",
+   "v": "Check polarity, series resistor, pinMode OUTPUT, code pin = wire pin."
+  },
+  {
+   "k": "Motor does not rotate",
+   "v": "Check driver enable, supply, input pins D6/D7, pin mismatch."
+  },
+  {
+   "k": "Servo does not move",
+   "v": "Signal pin vs code, 5 V supply strength, GND common."
+  },
+  {
+   "k": "Gas readings unchanged",
+   "v": "Analog wire on A0, divider GND, move the sim slider."
+  },
+  {
+   "k": "Ultrasonic reads zero",
+   "v": "Trig/Echo swapped is suspect #1."
+  },
+  {
+   "k": "LCD no text",
+   "v": "Contrast potentiometer before rewiring."
+  },
+  {
+   "k": "PIR never triggers",
+   "v": "OUT on pin 7, warm-up, simulated motion on."
+  },
+  {
+   "k": "LDR LED inverted",
+   "v": "Divider legs swapped or comparison inverted."
+  }
+ ],
+ "prompts": [
+  {
+   "t": "Understand a component",
+   "p": "Explain [component name] to me as if I have never studied electronics. Start with physical appearance, internal working, pins, Arduino connections and real-world applications. Use analogies and end with 3 questions."
+  },
+  {
+   "t": "Understand circuit connections",
+   "p": "I am a complete beginner. Explain why every wire in this Arduino circuit is connected where it is, the role of each pin, and what happens if a connection is missing or wrong."
+  },
+  {
+   "t": "Debug my circuit",
+   "p": "Act as my Arduino debugging tutor. Ask about my connections, readings and expected behaviour. Help me find the problem step by step instead of immediately giving the solution."
+  },
+  {
+   "t": "Block to C++",
+   "p": "Help me convert my Arduino block-programming logic into C++. Explain every statement, function and parameter in beginner-friendly language."
+  },
+  {
+   "t": "Test my knowledge",
+   "p": "Act as an electronics examiner. Ask application-based MCQs and debugging questions about [component], one at a time. Evaluate each answer and explain mistakes."
+  },
+  {
+   "t": "Predict the output",
+   "p": "I will paste Arduino code. Before explaining, ask me to predict the circuit behaviour, then check my prediction line by line."
+  }
+ ]
+}
