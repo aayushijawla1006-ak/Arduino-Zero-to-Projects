@@ -198,4 +198,4 @@ Start: [Smart Home Monitoring System](../04-integrated-projects/smart-home-monit
 
 ---
 
-<sub>📚 Older practice files, kept for reference: [MCQs](mcqs.md) · [Circuit puzzles](circuit-puzzles.md) · [Debugging challenges](debugging-challenges.md) · [Modification challenges](modification-challenges.md)</sub>
+<sub>🔧 Short on time? Pick a one-line twist from [Modification challenges](modification-challenges.md).</sub>
