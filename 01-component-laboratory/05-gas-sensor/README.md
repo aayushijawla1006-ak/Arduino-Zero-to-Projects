@@ -148,7 +148,10 @@ Record clean-air baseline, then add an LED that lights above a threshold you jus
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Gas & Smoke Detector — Block Coding](https://www.youtube.com/watch?v=ddQUlrxESEU) — 5:42 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Gas Detector with Gas Sensor & LED — Block Coding](https://www.youtube.com/watch?v=cHQgAc_J-u8) — 8:58 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Gas Sensor — Gas Leakage Detector](https://www.youtube.com/watch?v=dHBh7_6NGBE) — 9:16 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Gas and Smoke Detector (MQ-2) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
