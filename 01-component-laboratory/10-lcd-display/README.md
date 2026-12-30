@@ -5,10 +5,9 @@
 ← [Previous](../09-motor-driver/README.md) · [All modules](../README.md) · [Next →](../11-potentiometer/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Map `LiquidCrystal(6,7,5,8,4,3)` to RS, E, DB4–DB7 without looking.
+- Explain contrast (potentiometer) vs backlight vs data.
+- Place text with `setCursor(column, row)` on both rows.
 
 ## A · Introduction
 An LCD is how projects talk back in words: readings, menus, status. 16 characters × 2 rows, driven by the LiquidCrystal library.
@@ -50,10 +49,10 @@ void loop()
 }
 ```
 
-**The idea:** `LiquidCrystal lcd(6,7,5,8,4,3)` declares RS=6, E=7, DB4=5, DB5=8, DB6=4, DB7=3. `setCursor(column, row)` positions the text; row 0 shows `HEY`, row 1 shows `AAYUSHI`. Change the strings — the display is yours now.
+**The idea:** `LiquidCrystal lcd(6,7,5,8,4,3)` declares RS=6, E=7, DB4=5, DB5=8, DB6=4, DB7=3. `setCursor(column, row)` positions the text; row 0 shows `HEY`, row 1 shows `AAYUSHI`. Change the strings — the display is yours now. Note `loop()` reprints the same text endlessly; harmless here, but a changing value (Section I's counter) needs a `delay()` and `lcd.clear()` or old characters linger.
 
 ## F · How to test
-Open the [Tinkercad simulation](https://www.tinkercad.com/things/8t5sepS73Ql-16x2-lcd?sharecode=8Lyty398WOkmm85ypYRC5f9aCBcuI7mwoldIVzOdJiI) and press **Start Simulation**. Run simulation: two lines of text appear. Turn the potentiometer and watch contrast fade in/out.
+Open the [Tinkercad simulation](https://www.tinkercad.com/things/8t5sepS73Ql-16x2-lcd?sharecode=8Lyty398WOkmm85ypYRC5f9aCBcuI7mwoldIVzOdJiI) and press **Start Simulation**. Two lines of text appear: `HEY` over `AAYUSHI`. Turn the potentiometer and watch contrast fade in/out.
 
 ## G · Troubleshooting — five classic mistakes
 1. Backlight on, no text — contrast potentiometer at an extreme.
@@ -62,61 +61,12 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/8t5sepS73Ql-16x
 4. Only first character — begin(16,2) missing/wrong.
 5. Blank after working — wiring disturbed; LCDs hate loose jumpers.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. `lcd.begin(16,2)` declares…**
-- A. 16 pins, 2 volts
-- B. 16 columns, 2 rows
-- C. Address 16
-- D. Speed
-
-<details><summary>Answer</summary>
-
-**B** — Display geometry.
-</details>
-
-**MCQ 2. RS pin distinguishes…**
-- A. Rows
-- B. Command vs character data
-- C. Red vs green
-- D. Reset
-
-<details><summary>Answer</summary>
-
-**B** — Register select.
-</details>
-
-**MCQ 3. Contrast is set by…**
-- A. Code only
-- B. Potentiometer on V0
-- C. Resistor on DB7
-- D. Serial
-
-<details><summary>Answer</summary>
-
-**B** — Classic beginner trap.
-</details>
-
-**Think 1. Why 4 data lines instead of 8?**
-
-<details><summary>Answer</summary>
-
-Saves pins; each byte travels as two 4-bit halves.
-</details>
-
-**Think 2. What must change to print a sensor value?**
-
-<details><summary>Answer</summary>
-
-lcd.print(variable) after setCursor, plus clearing old digits.
-</details>
-
-**Debugging challenge. Backlight glows, screen blank. First thing you touch?**
-
-<details><summary>Answer</summary>
-
-The contrast potentiometer — before rewiring anything.
-</details>
+- [ ] Run it: `HEY` on row 0, `AAYUSHI` on row 1. Turn the potentiometer until text fades, then back.
+- [ ] Change both strings in a copy and predict exact cursor positions before running.
+- [ ] Swap DB4/DB5 in the constructor only, run, and see garbled text — code/wiring mismatch, LCD edition.
 
 ## I · Mini challenge
 Print your name on row 0 and a live counter on row 1.
@@ -124,17 +74,17 @@ Print your name on row 0 and a live counter on row 1.
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/8t5sepS73Ql-16x2-lcd?sharecode=8Lyty398WOkmm85ypYRC5f9aCBcuI7mwoldIVzOdJiI)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
-- [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
+- [LiquidCrystal library — official Arduino documentation](https://docs.arduino.cc/libraries/liquidcrystal/)
 - 🎬 **Watch:** ▶ [Print Your Name in LCD — Text Coding](https://www.youtube.com/watch?v=JkEP_0k0-MI) — 10:48 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [LCD with Arduino — Interface LCD](https://www.youtube.com/watch?v=t91pe0hFpkg) — 12:49 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [I2C LCD Configuration with Arduino Uno](https://www.youtube.com/watch?v=FSvoH_zhRyc) — 6:07 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain 16×2 LCD Display to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain 16×2 LCD Display to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../09-motor-driver/README.md) · [Next →](../11-potentiometer/README.md)
