@@ -188,7 +188,7 @@ flowchart TD
 - 🖼️ **Complete circuits, always** — full Arduino, every component, all wires in frame. *Nothing cropped. Ever.*
 - 📋 **Copyable code** — never a code screenshot. Copy → paste → run → change **one** number → predict → repeat.
 - 🧩 **Clean blocks** — tidy block screenshots + equivalent C++ beside them.
-- 🐛 **Real bugs kept as lessons** — wrong pin, silent LED, empty canvas. You debug them like an engineer.
+- 🐛 **Real bugs kept as lessons** — wrong pin, silent LED, missing loop. You debug them like an engineer.
 - 💸 **Zero cost** — free Tinkercad simulations. No kit, no shipping, no excuses.
 - ✅ **Honest labels** — original vs fixed vs created-for-learning, always marked.
 
@@ -260,9 +260,9 @@ flowchart LR
 </tr>
 <tr>
 <td align="center" width="50%" valign="top">
-<a href="01-component-laboratory/03-push-button/README.md"><img src="01-component-laboratory/03-push-button/starter-circuit.svg" width="400" alt="Push Button + LED — rebuild starter diagram (button on pin 2, LED on pin 8)"></a>
-<br><b>🔘 03 · Push Button + LED</b> &nbsp;<code>Rebuild</code>
-<br><b>Empty canvas. Your hands. Build it.</b>
+<a href="01-component-laboratory/03-push-button/README.md"><img src="01-component-laboratory/03-push-button/circuit.png" width="400" alt="Push Button + LED — complete circuit"></a>
+<br><b>🔘 03 · Push Button + LED</b> &nbsp;<code>Blocks</code>
+<br><b>Press it. Light it. Spot the missing loop.</b>
 <br>⚡ Superpower: digital input
 <br><a href="01-component-laboratory/03-push-button/README.md">📖 Read module</a> · <a href="https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM">▶ Simulate</a>
 </td>
@@ -343,7 +343,7 @@ flowchart LR
 <summary>🔍 <b>Honest notes — the fine print, no hiding</b></summary>
 
 - 🎛️ Code modes are genuinely mixed: some **Text C++**, some **Blocks** — that's real learning, not a script.
-- 📭 Module 03's shared canvas was empty → it became a **rebuild guide** with starter code created for learning, labelled as such.
+- 🐛 Module 03's blocks have **no `forever` loop** → the button is checked once. Kept as-is and labelled, with the fixed version beside it.
 - 🔧 Module 04's LED blocks were **added in a copy**; the module documents exactly what changed.
 - 🚫 Originals are never altered. Ever.
 
