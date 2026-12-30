@@ -2,7 +2,7 @@
 
 1. Blink LED: add a chase sequence.
 2. DC Motor: fix pin 9/10, add pause between reversals.
-3. Push Button: rebuild the empty module completely.
+3. Push Button: add the missing forever loop, then make it a toggle (press on, press off).
 4. Servo: drive the forgotten LED.
 5. Gas: baseline + justified alarm threshold.
 6. Ultrasonic: 'TOO CLOSE' serial warning.
