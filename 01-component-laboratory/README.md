@@ -11,7 +11,7 @@ flowchart TD
 
     M01["💡 01 · LED Blinking<br/>Three colours, three speeds<br/>🌱 Beginner · ~30 min"]
     M02["⚙️ 02 · DC Motor<br/>Spin and reverse<br/>🌱 Beginner · ~35 min"]
-    M03["🔘 03 · Push Button + LED<br/>Rebuild it yourself<br/>🌱 Beginner · ~40 min"]
+    M03["🔘 03 · Push Button + LED<br/>Press = light · spot the bug<br/>🌱 Beginner · ~40 min"]
     M04["🎯 04 · Servo + Push Button<br/>Press → 90° · Release → 0°<br/>🌿 Beginner+ · ~45 min"]
     M05["🌫️ 05 · Gas & Smoke MQ-2<br/>Raw readings first<br/>🌿 Beginner+ · ~40 min"]
     M06["📏 06 · Ultrasonic HC-SR04<br/>Distance from sound<br/>🔥 Intermediate · ~50 min"]
@@ -65,7 +65,7 @@ flowchart TD
 |---|---|---|---|---|
 | 01 | 💡 [LED Blinking — Three Colours, Three Speeds](01-led-blinking/README.md) | 🌱 Beginner | ~30 min | [▶ Simulate](https://www.tinkercad.com/things/c0jDq9I8WaG-blink-led?sharecode=tb1hXSAR2NPY1x-9afyBjIgBBvFbA9yMljZ7p3A0c_8) |
 | 02 | ⚙️ [DC Motor — Spin and Reverse](02-dc-motor/README.md) | 🌱 Beginner | ~35 min | [▶ Simulate](https://www.tinkercad.com/things/9MhzYprteAd-dc-motor?sharecode=v2_8fbj4tpFE5uawecLwHA-XuEwqtA1vglFN89tf8ko) |
-| 03 | 🔘 [Push Button Controlling LED — Rebuild Module](03-push-button/README.md) | 🌱 Beginner | ~40 min | [▶ Simulate](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM) |
+| 03 | 🔘 [Push Button Controlling LED — Press = Light](03-push-button/README.md) | 🌱 Beginner | ~40 min | [▶ Simulate](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM) |
 | 04 | 🎯 [Servo Motor with Push Button](04-servo-motor/README.md) | 🌿 Beginner+ | ~45 min | [▶ Simulate](https://www.tinkercad.com/things/7g9gTDh792z-push-button-control-servo-motor?sharecode=Bvehz_KyLVzI-nZ3MJEePe3XZKw1NDKdzmXeo9qhoE8) |
 | 05 | 🌫️ [Gas and Smoke Detector (MQ-2) — Raw Readings](05-gas-sensor/README.md) | 🌿 Beginner+ | ~40 min | [▶ Simulate](https://www.tinkercad.com/things/4MhITNXosI7-gas-and-smoke-sensor?sharecode=slhLJ9gJc2kdhL_atpr6ge8t6HUEnfaMToHOZAWwFcU) |
 | 06 | 📏 [Ultrasonic Distance Measurement (HC-SR04)](06-ultrasonic-sensor/README.md) | 🔥 Intermediate | ~50 min | [▶ Simulate](https://www.tinkercad.com/things/82whhRoqQiM-ultrasonic-sensor-for-distance-measurement?sharecode=F7NSRG3mrbBu8qKsrM5OC2usXAXIdIgYpBBk6BW0lQc) |
