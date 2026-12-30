@@ -121,4 +121,4 @@
 - ▶ [Traffic Turbine Model — Vertical Axis Wind Turbine](https://www.youtube.com/watch?v=PPXmkHi6sLg) — 11:22 · EAZYTRONIC
 
 ---
-*All 70 playlist videos placed exactly once above, plus the breadboard guide. Videos belong to their creators (EAZYTRONIC, DIY Builder, TEKNOISTIX); this page only links them.*
+
