@@ -157,7 +157,10 @@ Add a second zone colour, or print 'TOO CLOSE' under 10 cm.
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/82whhRoqQiM-ultrasonic-sensor-for-distance-measurement?sharecode=F7NSRG3mrbBu8qKsrM5OC2usXAXIdIgYpBBk6BW0lQc)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Distance Measure with Ultrasonic Sensor — Block Coding](https://www.youtube.com/watch?v=FT2zIWqtbTI) — 4:32 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Distance Measurement with LED — Block Coding](https://www.youtube.com/watch?v=BFNc6GWERU4) — 10:54 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Ultrasonic Sensor with LED (English)](https://www.youtube.com/watch?v=0O0XP51gtpw) — 11:15 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Ultrasonic Distance Measurement (HC-SR04) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
