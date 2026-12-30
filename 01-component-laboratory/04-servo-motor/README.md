@@ -145,7 +145,9 @@ Make the LED light exactly when the servo is at 90° — fixing the undriven LED
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/7g9gTDh792z-push-button-control-servo-motor?sharecode=Bvehz_KyLVzI-nZ3MJEePe3XZKw1NDKdzmXeo9qhoE8)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Push Button Control LED & Servo Motor — Block Coding](https://www.youtube.com/watch?v=HFuvQavc7so) — 6:29 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Servo Motor Control — Block Coding](https://www.youtube.com/watch?v=j6UWGfaPzWI) — 4:30 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Servo Motor with Push Button to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
