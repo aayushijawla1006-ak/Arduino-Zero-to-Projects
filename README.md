@@ -260,7 +260,7 @@ flowchart LR
 </tr>
 <tr>
 <td align="center" width="50%" valign="top">
-<a href="01-component-laboratory/03-push-button/README.md"><img src="01-component-laboratory/03-push-button/circuit.png" width="400" alt="Push Button + LED — complete circuit"></a>
+<a href="01-component-laboratory/03-push-button/README.md"><img src="01-component-laboratory/03-push-button/starter-circuit.svg" width="400" alt="Push Button + LED — rebuild starter diagram (button on pin 2, LED on pin 8)"></a>
 <br><b>🔘 03 · Push Button + LED</b> &nbsp;<code>Rebuild</code>
 <br><b>Empty canvas. Your hands. Build it.</b>
 <br>⚡ Superpower: digital input
@@ -495,7 +495,9 @@ flowchart LR
 
 - 📖 [Official documentation](07-learning-resources/official-documentation.md) — Arduino references first, always
 - 🤖 [Copyable AI tutor prompts](07-learning-resources/ai-learning-prompts.md) — learn any component step by step
-- 🎬 [YouTube learning library](07-learning-resources/youtube-resources.md) — only verified links listed
+- 🎬 [YouTube learning library](07-learning-resources/youtube-resources.md) — 70 videos segregated by level/module
+- ▶ [EAZYTRONIC playlist — TinkerCad Tutorial in Hindi](https://www.youtube.com/playlist?list=PL4an6ELdlijducM1Y3oltzyFagC6Hx23Z)
+- 🍞 [Breadboard for beginners (Hindi)](https://youtu.be/xXvGHVFpq7c?si=Z3tSlRVSGNxrefX1) — TEKNOISTIX
 
 <details>
 <summary>🗂️ <b>Repository map — click to open</b></summary>
@@ -530,12 +532,6 @@ assets/                      🎨 Banner, component strip, level banners, diagra
 - 🤖 **AI-assisted:** documentation, quizzes, website — verified against her actual circuits
 - 🌐 **External:** Arduino docs and linked videos belong to their creators
 - 🔍 Unreadable resistor values / wire ends are marked as such — never invented
-
-## 📜 License
-
-- ⚖️ Final license is Aayushi's choice
-- 📄 Draft MIT text for code: [LICENSE-MIT-DRAFT.md](LICENSE-MIT-DRAFT.md)
-- 📚 Documentation licensing still to be decided
 
 ---
 
