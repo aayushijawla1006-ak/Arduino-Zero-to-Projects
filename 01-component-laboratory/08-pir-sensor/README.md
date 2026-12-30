@@ -133,7 +133,10 @@ Add a 5-second hold: green stays on 5 s after last motion.
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/bOS6c39B35c-pir-motion-detector?sharecode=eeh51vyMSG_2zV9-SIxnD4GHA1vQ4RrtbO9af8c_RFM)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Motion Detection using PIR — Block Coding](https://www.youtube.com/watch?v=bmMZ73-ygGU) — 4:08 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Motion Detector with LED & PIR — Block Coding](https://www.youtube.com/watch?v=xJh_OB7PaOs) — 9:27 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [PIR Motion Sensor Tutorial](https://www.youtube.com/watch?v=PHpY_2R8O08) — 7:34 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain PIR Motion Detector to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
