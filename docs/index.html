@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARDUINO: ZERO TO PROJECTS</title>
-<meta name="description" content="From your first LED to building intelligent electronic systems. Interactive Arduino learning from real Tinkercad experiments.">
+<meta name="description" content="From your first LED to building intelligent electronic systems. Interactive Arduino learning from real Tinkercad experiments: 11 component modules, mini challenges and a Smart Home project.">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,8 +13,8 @@
   <h1>ARDUINO: ZERO TO PROJECTS</h1>
   <p class="tagline">From Your First LED to Building Intelligent Electronic Systems.</p>
   <nav aria-label="Main">
-    <a href="#roadmap">Roadmap</a><a href="#modules">Modules</a><a href="#quiz">Quiz</a>
-    <a href="#games">Challenges</a><a href="#trouble">Troubleshooting</a><a href="#prompts">AI Tutor</a>
+    <a href="#mode">Your Mode</a><a href="#roadmap">Roadmap</a><a href="#modules">Modules</a>
+    <a href="#challenges">Mini Challenges</a><a href="#resources">Resources</a>
   </nav>
   <div class="progress-wrap" aria-label="Your progress">
     <div class="progress-bar"><div id="progressFill"></div></div>
@@ -23,6 +23,16 @@
   </div>
 </header>
 <main>
+  <section id="mode" aria-labelledby="modeH">
+    <h2 id="modeH">Switch Your Mode</h2>
+    <p>Start where you are — you can switch any time; the levels connect.</p>
+    <p role="group" aria-label="Learning mode">
+      <button id="modeBeginner" type="button" data-mode="beginner" aria-pressed="true">🌱 Beginner</button>
+      <button id="modeIntermediate" type="button" data-mode="intermediate" aria-pressed="false">🔗 Intermediate</button>
+    </p>
+    <div id="modePanel" class="card" aria-live="polite"></div>
+  </section>
+
   <section id="roadmap" aria-labelledby="roadmapH"><h2 id="roadmapH">Learning Roadmap</h2><ol id="roadmapList" class="roadmap"></ol></section>
 
   <section id="modules" aria-labelledby="modulesH">
@@ -32,42 +42,34 @@
     <div id="cards" class="cards"></div>
     <article class="card smart">
       <h3>Level 4 · Multi-Sensor Smart Home Monitoring System</h3>
-      <p>LDR lighting + PIR motion + MQ-2 gas + servo door + LCD. Educational simulation only — not a certified security system.</p>
+      <p id="smartSummary">LDR lighting (A0) + PIR motion (D3) + MQ-2 gas (A1) + servo door (D4) + 16×2 LCD. The shared indicator on D2 is ON when it is dark <strong>OR</strong> motion is detected, and OFF only when it is light and still. The LCD (RS/E/DB4–DB7 = 11/9/8/7/6/5) prints “Hey” / “Aayushi Kumari”. Educational simulation only — not a certified security system.</p>
       <p><a id="smartLink" href="#" target="_blank" rel="noopener">▶ Open simulation</a> · <a href="../04-integrated-projects/smart-home-monitoring-system/README.md">Read the project page</a></p>
     </article>
   </section>
 
-  <section id="quiz" aria-labelledby="quizH">
-    <h2 id="quizH">Knowledge Quiz</h2>
-    <p>Instant feedback, explanations, score and retry. Questions come from the modules' verified content.</p>
-    <div id="quizBox"></div>
-    <p id="score" aria-live="polite"></p>
-    <button id="retryQuiz" type="button">Retry quiz</button>
+  <section id="challenges" aria-labelledby="challengesH">
+    <h2 id="challengesH">🛠️ Mini Challenges — Learn by Doing</h2>
+    <p>Reading builds knowledge. Building builds skill. Climb the ladder: 🟢 tweak one component → 🟡 add a situation → 🟠 integrate two components → 🏠 upgrade the Smart Home. A challenge is done only when its <strong>Verify</strong> check passes in simulation.</p>
+    <label for="challengeLevel">Show</label>
+    <select id="challengeLevel">
+      <option value="">All levels</option>
+      <option value="A">🟢 Level A — Tweak one component</option>
+      <option value="B">🟡 Level B — Add a situation</option>
+      <option value="C">🟠 Level C — Integrate two components</option>
+      <option value="S">🏠 Smart Home upgrades</option>
+    </select>
+    <div id="challengeBox"></div>
+    <p><a href="../06-practice-and-challenges/README.md">All mini challenges — full build, twist and stretch for every card →</a></p>
   </section>
 
-  <section id="games" aria-labelledby="gamesH">
-    <h2 id="gamesH">Challenges</h2>
-    <h3>Guess the Component</h3><div id="guessBox"></div>
-    <h3>Circuit Detective</h3><div id="detectiveBox"></div>
-    <h3>Predict the Output</h3><div id="predictBox"></div>
-    <h3>Pin Identification — match pin to function</h3><div id="pinBox"></div>
-  </section>
-
-  <section id="trouble" aria-labelledby="troubleH">
-    <h2 id="troubleH">Troubleshooting Search</h2>
-    <label for="troubleSearch">Describe the problem</label>
-    <input id="troubleSearch" type="search" placeholder="Try: LCD, motor, zero…" autocomplete="off">
-    <ul id="troubleList"></ul>
-  </section>
-
-  <section id="prompts" aria-labelledby="promptsH">
-    <h2 id="promptsH">Learn With AI — Copyable Prompts</h2>
-    <p>Paste into a new <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a> conversation. Self-contained, no personal history needed.</p>
-    <div id="promptBox"></div>
+  <section id="resources" aria-labelledby="resourcesH">
+    <h2 id="resourcesH">🎬 Resources</h2>
+    <div id="resourceBox"></div>
+    <p>Rule: try the simulation once first, then watch the video for your module — then rebuild from memory.</p>
   </section>
 </main>
 <footer>
-  <p>Experiments by Aayushi (<a href="https://github.com/aayushijawla1-dev">@aayushijawla1-dev</a>) · Documentation AI-assisted and verified against her actual circuits · <a href="../README.md">Repository README</a></p>
+  <p>Experiments by Aayushi (<a href="https://github.com/aayushijawla1006-ak">@aayushijawla1006-ak</a>) · Documentation AI-assisted and verified against her actual circuits · <a href="../README.md">Repository README</a></p>
 </footer>
 <script src="js/app.js"></script>
 </body>
