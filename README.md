@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="assets/banner/banner.svg" width="100%" alt="ARDUINO: ZERO TO PROJECTS — From your first LED to building intelligent electronic systems">
+<img src="assets/banner/banner.png" width="100%" alt="ARDUINO: ZERO TO PROJECTS — From your first LED to building intelligent electronic systems">
 
-# ⚡ Arduino: Zero to Projects ⚡
+**💡 First LED today. Intelligent systems tomorrow. 🤖**
+<br>No hardware · No kit · No cost — just you, a browser, and eleven real circuits.
 
-### 💡 *First LED today. Intelligent systems tomorrow.* 🤖
+<table>
+<tr>
+<td align="center" width="25%"><a href="00-getting-started/README.md"><b>🚀 START<br>Level 0</b></a></td>
+<td align="center" width="25%"><a href="01-component-laboratory/README.md"><b>🧪 ENTER<br>the Lab</b></a></td>
+<td align="center" width="25%"><a href="docs/index.html"><b>🎮 PLAY<br>&amp; Learn</b></a></td>
+<td align="center" width="25%"><a href="04-integrated-projects/smart-home-monitoring-system/README.md"><b>🏠 FINAL BOSS<br>Smart Home</b></a></td>
+</tr>
+</table>
 
-> **No hardware. No kit. No cost. Just you, a browser, and eleven real circuits waiting to be conquered.**
-
-![Modules](https://img.shields.io/badge/%F0%9F%A7%AA_modules-11-1256a0?style=for-the-badge)
-![Simulations](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_Tinkercad_simulations-12-39c2d7?style=for-the-badge)
-![Levels](https://img.shields.io/badge/%F0%9F%8F%86_levels-0_to_5-0b2a52?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/%F0%9F%92%B8_hardware_needed-none-2ea44f?style=for-the-badge)
-![Code](https://img.shields.io/badge/%F0%9F%93%8B_code-copyable-orange?style=for-the-badge)
-
-### [🚀 START AT LEVEL 0](00-getting-started/README.md) &nbsp;·&nbsp; [🧪 ENTER THE LAB](01-component-laboratory/README.md) &nbsp;·&nbsp; [🎮 PLAY & LEARN](docs/index.html) &nbsp;·&nbsp; [🏠 FINAL BOSS: SMART HOME](04-integrated-projects/smart-home-monitoring-system/README.md)
+<img src="assets/components/component-strip.svg" width="100%" alt="Meet your components — LED, button, DC motor, servo, PIR, ultrasonic, LDR, MQ-2 gas sensor, potentiometer, LCD, L293D and Arduino Uno">
 
 </div>
 
@@ -214,8 +214,6 @@ flowchart LR
 
 ---
 
----
-
 ## 🌱 Level 0 · Spawn Point
 
 <img src="assets/levels/level-0.svg" width="100%" alt="Level 0 Spawn Point — battery, resistor and your first glowing LED">
@@ -228,6 +226,17 @@ flowchart LR
 
 <img src="assets/levels/level-1.svg" width="100%" alt="Level 1 Component Lab — LED, spinning motor, sweeping servo and ultrasonic waves">
 
+
+**👀 Meet the sensors first** — the four senses your Arduino is about to grow:
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ MQ-2 Gas — complete circuit"></a><br><b>🌫️ MQ-2 Gas</b><br><sub>a nose for smoke</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/06-ultrasonic-sensor/README.md"><img src="01-component-laboratory/06-ultrasonic-sensor/circuit.png" width="180" alt="📏 Ultrasonic — complete circuit"></a><br><b>📏 Ultrasonic</b><br><sub>echo eyes</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 LDR — complete circuit"></a><br><b>🌗 LDR</b><br><sub>darkness sense</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ PIR — complete circuit"></a><br><b>👁️ PIR</b><br><sub>motion sense</sub></td>
+</tr>
+</table>
 
 > [!TIP]
 > 👇 **Every card = the complete circuit.** Click the image to open the module. Click **▶ Simulate** to run it live in Tinkercad.
@@ -342,8 +351,6 @@ flowchart LR
 
 ---
 
----
-
 ## 💻 Level 2 · Code Spells
 
 <img src="assets/levels/level-2.svg" width="100%" alt="Level 2 Code Spells — Arduino code typing itself, LED switching on">
@@ -361,6 +368,18 @@ flowchart LR
 - 🧠 **Thresholds + decisions** — when does "dark" become "turn the light on"?
 - 🐛 Debug a whole system, not just one wire
 - 👉 **[Start Level 3 →](03-circuit-integration/README.md)**
+
+**🧩 The team you are combining** — three senses, one brain:
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 LDR — complete circuit"></a><br><b>🌗 LDR</b><br><sub>is it dark?</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ PIR — complete circuit"></a><br><b>👁️ PIR</b><br><sub>someone there?</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ MQ-2 — complete circuit"></a><br><b>🌫️ MQ-2</b><br><sub>gas rising?</sub></td>
+<td align="center" valign="top"><a href="04-integrated-projects/smart-home-monitoring-system/README.md"><img src="04-integrated-projects/smart-home-monitoring-system/circuit.png" width="180" alt="🏠 Together — complete circuit"></a><br><b>🏠 Together</b><br><sub>one smart system</sub></td>
+</tr>
+</table>
+
 
 ---
 
@@ -401,11 +420,21 @@ flowchart LR
 | 🚪 Servo door | Module 04 · Servo | Opens on sensor command |
 | 🖥️ LCD display | Module 10 · LCD | Greets: **Hey / Aayushi Kumari** |
 
+**🔍 Every subsystem, up close** — click any circuit to revisit its module:
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 Auto light — complete circuit"></a><br><b>🌗 Auto light</b><br><sub>Module 07</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ Motion — complete circuit"></a><br><b>👁️ Motion</b><br><sub>Module 08</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ Gas guard — complete circuit"></a><br><b>🌫️ Gas guard</b><br><sub>Module 05</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/04-servo-motor/README.md"><img src="01-component-laboratory/04-servo-motor/circuit.png" width="180" alt="🚪 Servo door — complete circuit"></a><br><b>🚪 Servo door</b><br><sub>Module 04</sub></td>
+<td align="center" valign="top"><a href="01-component-laboratory/10-lcd-display/README.md"><img src="01-component-laboratory/10-lcd-display/circuit.png" width="180" alt="🖥️ LCD greeting — complete circuit"></a><br><b>🖥️ LCD greeting</b><br><sub>Module 10</sub></td>
+</tr>
+</table>
+
 - 💡 **Dark OR motion → LED on.** Two sensors, one smart decision — traced step by step in the project page.
 - 🔜 **Next upgrade:** live sensor values dancing on the LCD.
 - ⚠️ Educational Tinkercad simulation only — **not** a certified home security system.
-
----
 
 ---
 
@@ -481,7 +510,7 @@ flowchart LR
 06-practice-and-challenges/  🎮 MCQs, puzzles, debugging, modifications
 07-learning-resources/       📚 Official docs, AI prompts, videos
 docs/                        🌐 Interactive website (GitHub Pages)
-assets/                      🎨 Banner, animated level banners, diagrams
+assets/                      🎨 Banner, component strip, level banners, diagrams
 ```
 
 </details>
