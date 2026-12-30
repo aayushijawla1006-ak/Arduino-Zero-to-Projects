@@ -1,68 +1,252 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="ARDUINO: ZERO TO PROJECTS — From Your First LED to Building Intelligent Electronic Systems.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-label="ARDUINO: ZERO TO PROJECTS — From your first LED to building intelligent electronic systems. Levels 0–5, 11 modules, 12 simulations, Blocks to C++.">
   <defs>
+    <!-- electric background: deep navy -> royal blue -> violet -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#081a33"/>
-      <stop offset="0.55" stop-color="#0b2a52"/>
-      <stop offset="1" stop-color="#1256a0"/>
+      <stop offset="0" stop-color="#04081f"/>
+      <stop offset="0.38" stop-color="#0a1e52"/>
+      <stop offset="0.72" stop-color="#123a8f"/>
+      <stop offset="1" stop-color="#2b0a63"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#39c2d7"/>
-      <stop offset="1" stop-color="#7ee0f2"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7ee0f2" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#7ee0f2" stop-opacity="0"/>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="0.45" stop-color="#38bdf8"/>
+      <stop offset="0.78" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="traceGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#155e9e"/>
+      <stop offset="0.6" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <linearGradient id="traceGradR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#5b21b6"/>
+      <stop offset="0.6" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+    <linearGradient id="chipGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="dotgrid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#7dd3fc" opacity="0.14"/>
+    </pattern>
+    <filter id="softBlur" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="nodeGlow" x="-160%" y="-160%" width="420%" height="420%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="1280" height="360" fill="url(#bg)"/>
-  <circle cx="640" cy="150" r="260" fill="url(#glow)"/>
+  <!-- ===== background ===== -->
+  <rect width="1600" height="500" fill="url(#bg)"/>
+  <rect width="1600" height="500" fill="url(#dotgrid)"/>
+  <ellipse cx="800" cy="120" rx="720" ry="300" fill="url(#glowCyan)"/>
+  <ellipse cx="90" cy="500" rx="520" ry="300" fill="url(#glowViolet)"/>
+  <ellipse cx="1560" cy="40" rx="480" ry="280" fill="url(#glowViolet)" opacity="0.8"/>
+  <ellipse cx="800" cy="520" rx="640" ry="220" fill="url(#glowCyan)" opacity="0.55"/>
 
-  <!-- circuit traces, left -->
-  <g stroke="#2f7fc4" stroke-width="3" fill="none" opacity="0.9">
-    <path d="M0 78 H150 L205 133 H300"/>
-    <path d="M0 150 H110 L160 200 H255"/>
-    <path d="M0 292 H180 L235 237 H320"/>
-    <path d="M70 360 V300 L120 250"/>
+  <!-- diagonal light streaks -->
+  <g opacity="0.10" fill="#a5f3fc">
+    <polygon points="1180,0 1330,0 980,500 830,500"/>
+    <polygon points="1400,0 1460,0 1110,500 1050,500"/>
   </g>
-  <!-- circuit traces, right -->
-  <g stroke="#2f7fc4" stroke-width="3" fill="none" opacity="0.9">
-    <path d="M1280 78 H1130 L1075 133 H980"/>
-    <path d="M1280 150 H1170 L1120 200 H1025"/>
-    <path d="M1280 292 H1100 L1045 237 H960"/>
-    <path d="M1210 360 V300 L1160 250"/>
+
+  <!-- ===== circuit traces, left (cyan) ===== -->
+  <g fill="none" stroke="url(#traceGrad)" stroke-width="4" stroke-linecap="round" opacity="0.95">
+    <path d="M-10 92 H210 L260 142 H330"/>
+    <path d="M-10 196 H140 L215 271 H320"/>
+    <path d="M-10 392 H230 L295 327 H340"/>
+    <path d="M110 510 V420 L185 345"/>
+    <path d="M-10 300 H90 L150 360"/>
   </g>
-  <!-- pads -->
-  <g fill="#39c2d7">
-    <circle cx="300" cy="133" r="7"/><circle cx="255" cy="200" r="7"/><circle cx="320" cy="237" r="7"/>
-    <circle cx="980" cy="133" r="7"/><circle cx="1025" cy="200" r="7"/><circle cx="960" cy="237" r="7"/>
-    <circle cx="150" cy="78" r="5"/><circle cx="1130" cy="78" r="5"/>
-    <circle cx="180" cy="292" r="5"/><circle cx="1100" cy="292" r="5"/>
+  <!-- energy pulses travelling the left traces -->
+  <g fill="none" stroke="#ecfeff" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 26" opacity="0.9">
+    <path d="M-10 92 H210 L260 142 H330">
+      <animate attributeName="stroke-dashoffset" from="280" to="0" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M-10 392 H230 L295 327 H340">
+      <animate attributeName="stroke-dashoffset" from="280" to="0" dur="3.2s" repeatCount="indefinite"/>
+    </path>
   </g>
-  <!-- lit LEDs -->
+
+  <!-- ===== circuit traces, right (violet) ===== -->
+  <g fill="none" stroke="url(#traceGradR)" stroke-width="4" stroke-linecap="round" opacity="0.95">
+    <path d="M1610 92 H1390 L1340 142 H1270"/>
+    <path d="M1610 196 H1460 L1385 271 H1280"/>
+    <path d="M1610 392 H1370 L1305 327 H1260"/>
+    <path d="M1490 510 V420 L1415 345"/>
+    <path d="M1610 300 H1510 L1450 360"/>
+  </g>
+  <g fill="none" stroke="#fdf4ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 26" opacity="0.9">
+    <path d="M1610 196 H1460 L1385 271 H1280">
+      <animate attributeName="stroke-dashoffset" from="280" to="0" dur="2.9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1610 392 H1370 L1305 327 H1260">
+      <animate attributeName="stroke-dashoffset" from="280" to="0" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- solder pads -->
+  <g fill="#0b1e4b" stroke="#67e8f9" stroke-width="3">
+    <circle cx="330" cy="142" r="9"/><circle cx="320" cy="271" r="9"/><circle cx="340" cy="327" r="9"/>
+    <circle cx="210" cy="92" r="7"/><circle cx="230" cy="392" r="7"/><circle cx="150" cy="360" r="7"/>
+  </g>
+  <g fill="#1e0a4b" stroke="#e879f9" stroke-width="3">
+    <circle cx="1270" cy="142" r="9"/><circle cx="1280" cy="271" r="9"/><circle cx="1260" cy="327" r="9"/>
+    <circle cx="1390" cy="92" r="7"/><circle cx="1370" cy="392" r="7"/><circle cx="1450" cy="360" r="7"/>
+  </g>
+
+  <!-- ===== pulsing LED nodes ===== -->
+  <g filter="url(#nodeGlow)">
+    <circle cx="260" cy="142" r="26" fill="url(#glowAmber)">
+      <animate attributeName="r" values="18;34;18" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="260" cy="142" r="10" fill="#fbbf24"/>
+    <circle cx="260" cy="142" r="4.5" fill="#fffbeb"/>
+
+    <circle cx="215" cy="271" r="22" fill="url(#glowCyan)">
+      <animate attributeName="r" values="15;29;15" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="271" r="9" fill="#22d3ee"/>
+    <circle cx="215" cy="271" r="4" fill="#ecfeff"/>
+
+    <circle cx="1340" cy="142" r="26" fill="url(#glowViolet)">
+      <animate attributeName="r" values="18;34;18" dur="2.4s" begin="0.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2.4s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1340" cy="142" r="10" fill="#e879f9"/>
+    <circle cx="1340" cy="142" r="4.5" fill="#fdf4ff"/>
+
+    <circle cx="1385" cy="271" r="22" fill="url(#glowCyan)">
+      <animate attributeName="r" values="15;29;15" dur="3s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1385" cy="271" r="9" fill="#34d399"/>
+    <circle cx="1385" cy="271" r="4" fill="#ecfdf5"/>
+
+    <circle cx="295" cy="327" r="20" fill="url(#glowCyan)">
+      <animate attributeName="r" values="13;26;13" dur="2.6s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="295" cy="327" r="8" fill="#f87171"/>
+    <circle cx="1305" cy="327" r="20" fill="url(#glowAmber)">
+      <animate attributeName="r" values="13;26;13" dur="2.6s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1305" cy="327" r="8" fill="#fbbf24"/>
+  </g>
+
+  <!-- floating particles -->
+  <g fill="#a5f3fc">
+    <circle cx="520" cy="70" r="3" opacity="0.8"><animate attributeName="cy" values="70;52;70" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.25;0.9;0.25" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="60" r="2.6" opacity="0.7"><animate attributeName="cy" values="60;44;60" dur="3.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="440" r="2.6" opacity="0.7"><animate attributeName="cy" values="440;424;440" dur="3.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="448" r="3" opacity="0.8"><animate attributeName="cy" values="448;430;448" dur="4.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="440" cy="420" r="2.2" opacity="0.6"><animate attributeName="cy" values="420;406;420" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1180" cy="430" r="2.2" opacity="0.6"><animate attributeName="cy" values="430;414;430" dur="3.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Arduino-style pin headers, top corners -->
+  <g fill="#0b1e4b" stroke="#38bdf8" stroke-width="2.5" opacity="0.9">
+    <circle cx="60" cy="42" r="8"/><circle cx="104" cy="42" r="8"/><circle cx="148" cy="42" r="8"/><circle cx="192" cy="42" r="8"/>
+    <circle cx="1408" cy="42" r="8"/><circle cx="1452" cy="42" r="8"/><circle cx="1496" cy="42" r="8"/><circle cx="1540" cy="42" r="8"/>
+  </g>
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#7dd3fc" text-anchor="middle" opacity="0.95">
+    <text x="60" y="74">13</text><text x="104" y="74">12</text><text x="148" y="74">11</text><text x="192" y="74">10</text>
+    <text x="1408" y="74">A0</text><text x="1452" y="74">A1</text><text x="1496" y="74">5V</text><text x="1540" y="74">GND</text>
+  </g>
+
+  <!-- ===== eyebrow pill ===== -->
   <g>
-    <circle cx="205" cy="133" r="16" fill="url(#glow)"/><circle cx="205" cy="133" r="7" fill="#ffd166"/>
-    <circle cx="1075" cy="133" r="16" fill="url(#glow)"/><circle cx="1075" cy="133" r="7" fill="#7ee0f2"/>
-    <circle cx="160" cy="200" r="14" fill="url(#glow)"/><circle cx="160" cy="200" r="6" fill="#ff7b7b"/>
-    <circle cx="1120" cy="200" r="14" fill="url(#glow)"/><circle cx="1120" cy="200" r="6" fill="#8be08b"/>
+    <rect x="400" y="52" width="800" height="52" rx="26" fill="#06122e" fill-opacity="0.55" stroke="url(#titleGrad)" stroke-width="2"/>
+    <path d="M440 62 L424 82 H436 L429 98 L451 76 H438 Z" fill="url(#boltGrad)" filter="url(#nodeGlow)"/>
+    <path d="M1176 62 L1160 82 H1172 L1165 98 L1187 76 H1174 Z" fill="url(#boltGrad)" filter="url(#nodeGlow)"/>
+    <text x="800" y="86" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="20" font-weight="800" letter-spacing="3" fill="#a5f3fc">INTERACTIVE · BEGINNER-FIRST · REAL CIRCUITS</text>
   </g>
 
-  <text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="6" fill="#7ee0f2">INTERACTIVE · BEGINNER-FIRST · REAL CIRCUITS</text>
-  <text x="640" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="800" fill="#ffffff">ARDUINO: ZERO TO PROJECTS</text>
-  <rect x="520" y="182" width="240" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="640" y="228" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#d7f1fa">From Your First LED to Building Intelligent Electronic Systems.</text>
+  <!-- ===== title (glow layer + main) ===== -->
+  <text x="800" y="216" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="88" font-weight="900" letter-spacing="1" fill="#38bdf8" opacity="0.55" filter="url(#softBlur)">ARDUINO: ZERO TO PROJECTS</text>
+  <text x="800" y="216" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="88" font-weight="900" letter-spacing="1"><tspan fill="#ffffff">ARDUINO: </tspan><tspan fill="url(#titleGrad)">ZERO TO PROJECTS</tspan></text>
 
-  <!-- level chips -->
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
-    <g fill="none" stroke="#39c2d7" stroke-width="2">
-      <rect x="336" y="262" width="140" height="38" rx="19"/>
-      <rect x="492" y="262" width="140" height="38" rx="19"/>
-      <rect x="648" y="262" width="140" height="38" rx="19"/>
-      <rect x="804" y="262" width="140" height="38" rx="19"/>
+  <!-- divider with pulsing centre LED -->
+  <g>
+    <rect x="470" y="246" width="300" height="5" rx="2.5" fill="url(#traceGrad)"/>
+    <rect x="830" y="246" width="300" height="5" rx="2.5" fill="url(#traceGradR)"/>
+    <circle cx="800" cy="248" r="22" fill="url(#glowAmber)">
+      <animate attributeName="r" values="14;27;14" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="248" r="9" fill="#fbbf24" filter="url(#nodeGlow)"/>
+    <circle cx="800" cy="248" r="3.6" fill="#fffbeb"/>
+  </g>
+
+  <!-- ===== subtitle ===== -->
+  <text x="800" y="310" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="600" fill="#dbeafe">From your <tspan fill="#fbbf24" font-weight="800">first LED</tspan> to building <tspan fill="#67e8f9" font-weight="800">intelligent electronic systems</tspan></text>
+
+  <!-- ===== stat chips ===== -->
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif" font-size="22" font-weight="800" letter-spacing="1.5">
+    <!-- LEVELS 0-5 -->
+    <g>
+      <rect x="228" y="348" width="234" height="58" rx="29" fill="url(#chipGrad)" stroke="#22d3ee" stroke-width="2.5"/>
+      <g fill="none" stroke="#67e8f9" stroke-width="3" stroke-linejoin="round">
+        <path d="M248 368 L264 360 L280 368 L264 376 Z"/>
+        <path d="M248 380 L264 388 L280 380"/>
+      </g>
+      <text x="369" y="385" text-anchor="middle" fill="#ffffff">LEVELS 0–5</text>
     </g>
-    <text x="406" y="287" fill="#ffffff">LEVELS 0–5</text>
-    <text x="562" y="287" fill="#ffffff">11 MODULES</text>
-    <text x="718" y="287" fill="#ffffff">12 SIMULATIONS</text>
-    <text x="874" y="287" fill="#ffffff">BLOCKS → C++</text>
+    <!-- 11 MODULES -->
+    <g>
+      <rect x="480" y="348" width="254" height="58" rx="29" fill="url(#chipGrad)" stroke="#38bdf8" stroke-width="2.5"/>
+      <g fill="#7dd3fc">
+        <rect x="504" y="364" width="12" height="12" rx="3"/><rect x="522" y="364" width="12" height="12" rx="3"/>
+        <rect x="504" y="382" width="12" height="12" rx="3"/><rect x="522" y="382" width="12" height="12" rx="3"/>
+      </g>
+      <text x="631" y="385" text-anchor="middle" fill="#ffffff">11 MODULES</text>
+    </g>
+    <!-- 12 SIMULATIONS -->
+    <g>
+      <rect x="752" y="348" width="309" height="58" rx="29" fill="url(#chipGrad)" stroke="#a855f7" stroke-width="2.5"/>
+      <path d="M781 364 L781 390 L803 377 Z" fill="#e879f9" filter="url(#nodeGlow)"/>
+      <text x="930" y="385" text-anchor="middle" fill="#ffffff">12 SIMULATIONS</text>
+    </g>
+    <!-- BLOCKS -> C++ -->
+    <g>
+      <rect x="1079" y="348" width="293" height="58" rx="29" fill="url(#chipGrad)" stroke="#f59e0b" stroke-width="2.5"/>
+      <g fill="none" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1125 366 L1111 377 L1125 388"/>
+        <path d="M1137 366 L1151 377 L1137 388"/>
+      </g>
+      <text x="1163" y="385" fill="#ffffff">BLOCKS</text>
+      <g fill="none" stroke="#fbbf24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1277 377 H1299"/>
+        <path d="M1291 368 L1301 377 L1291 386"/>
+      </g>
+      <text x="1307" y="385" fill="#ffffff">C++</text>
+    </g>
   </g>
+
+  <!-- bottom edge glow line -->
+  <rect x="0" y="494" width="1600" height="6" fill="url(#titleGrad)" opacity="0.85"/>
 </svg>
