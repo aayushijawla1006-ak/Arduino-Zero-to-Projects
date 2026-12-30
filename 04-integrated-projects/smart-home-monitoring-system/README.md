@@ -98,7 +98,17 @@ void loop() {
 ```
 
 ## Testing procedure
-Start simulation. Vary light, trigger PIR, raise gas slider one at a time. Predict pin 2, servo and serial output *before* each change. Check all four combinations: dark/still, dark/motion, light/motion, light/still — pin 2 should be HIGH for the first three and LOW only for the last.
+Start simulation. Vary light, trigger PIR, raise gas slider **one at a time**, predicting pin 2, servo and serial output *before* each change:
+
+| Test | Expected |
+|---|---|
+| Dark (LDR ≤ 255), still | Pin 2 HIGH |
+| Dark, motion | Pin 2 HIGH |
+| Light, motion | Pin 2 HIGH (motion forces it on) |
+| Light, still | Pin 2 LOW — the only LOW case |
+| Gas < 150 | Servo 0°, gas value on serial |
+| Gas ≥ 150 | Servo 90° |
+| Always | LCD shows `Hey` / `Aayushi Kumari` (greeting, not live values) |
 
 ## Troubleshooting
 - Indicator ON in daylight → motion is forcing pin 2 HIGH (by design); check PIR state before blaming the LDR.
