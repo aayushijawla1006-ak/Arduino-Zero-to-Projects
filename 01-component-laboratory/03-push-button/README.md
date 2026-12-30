@@ -20,11 +20,22 @@ Pressing bridges two contacts. A pull-down (or pull-up) resistor gives the pin a
 - 4 legs — opposite pairs connect when pressed
 - One side → 5 V (or GND), other side → input pin + resistor to GND (pull-down)
 
-## D · Circuit connections (verified from Aayushi's copied project)
+## D · Circuit connections — rebuild starter
+<a href="starter-circuit.svg"><img src="starter-circuit.svg" width="100%" alt="Rebuild starter diagram: push button to pin 2 with 10 kΩ pull-down to GND, LED with resistor to pin 8 — press = LED on"></a>
+
+> 🎨 **This is a starter diagram, not a screenshot** — it shows the circuit *you* are about to build.
+
+- 🔘 Button: one side → **5 V**, other side → **pin 2**, with a **10 kΩ pull-down** resistor from pin 2 to **GND**
+- 💡 LED: **pin 8** → resistor → LED anode (+); LED cathode (−) → **GND**
+- ⚡ Logic: **press = pin 2 HIGH = LED ON** · release = LOW = LED OFF
+- ⚠️ Verified status: the shared Tinkercad canvas for this project is **empty** — 'No programmable components in this circuit.' There is no button, LED or code to document yet. This module is therefore a **rebuild-from-scratch guide**, not a completed experiment.
+
+<details><summary>📭 Evidence — the shared canvas as received (empty)</summary>
+
 <a href="circuit.png"><img src="circuit.png" width="100%" alt="The shared Tinkercad canvas — genuinely empty, nothing built yet"></a>
 
-- ⚠️ Verified status: the shared Tinkercad canvas for this project is **empty** — 'No programmable components in this circuit.' There is no button, LED or code to document yet. This module is therefore a **rebuild-from-scratch guide**, not a completed experiment. `circuit.png` shows the empty canvas honestly.
-- Rebuild target: button → pin 2 with 10 kΩ pull-down to GND; LED + resistor → pin 8.
+`circuit.png` is kept as honest evidence of the empty canvas — it is **not** the circuit to build. Build the starter diagram above instead.
+</details>
 
 ## E · Code — copy it, run it, change it
 
@@ -130,7 +141,9 @@ Rebuild it, screenshot circuit + code, and replace this module's placeholder ima
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/bBATPJyMIsE-push-button-control-led?sharecode=61MYYp4BIUYOGDJh__NFi9CX8CcNfzlKf8wFU_NHrdM)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Push Button Control LED — Block Coding](https://www.youtube.com/watch?v=HB9fo06zjM4) — 7:30 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [Push Button LED — Code](https://www.youtube.com/watch?v=zQWgQ7_mTmQ) — 5:15 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Push Button Controlling LED to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
