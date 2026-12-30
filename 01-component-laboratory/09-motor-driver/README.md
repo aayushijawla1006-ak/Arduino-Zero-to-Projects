@@ -5,10 +5,9 @@
 ← [Previous](../08-pir-sensor/README.md) · [All modules](../README.md) · [Next →](../10-lcd-display/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Explain how an L293D H-bridge reverses a motor from D6/D7 logic inputs.
+- Contrast this with Module 02's direct pin drive.
+- State what you could not verify (exact L293D pin numbers) before rebuilding.
 
 ## A · Introduction
 A motor driver is the muscle between Arduino's brain and a motor: it supplies real current, protects the board, and reverses direction safely. This fixes Module 02's direct-drive weakness.
@@ -69,64 +68,15 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/9Fk9RTF3Q6W-dc-
 4. Chip hot — motor current beyond driver rating.
 5. Arduino resets — shared weak supply, no decoupling.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. An H-bridge controls…**
-- A. Brightness
-- B. Motor direction
-- C. Distance
-- D. Temperature
-
-<details><summary>Answer</summary>
-
-**B** — It routes current either way through the motor.
-</details>
-
-**MCQ 2. Inputs here are…**
-- A. D9/D10
-- B. D6/D7
-- C. A0/A1
-- D. D3/D4
-
-<details><summary>Answer</summary>
-
-**B** — Verified blocks.
-</details>
-
-**MCQ 3. Direction changes every…**
-- A. 200 ms
-- B. 2 s
-- C. 10 s
-- D. Never
-
-<details><summary>Answer</summary>
-
-**B** — Verified wait blocks.
-</details>
-
-**Think 1. Why separate motor supply from logic supply in real builds?**
-
-<details><summary>Answer</summary>
-
-Motors draw surges and noise that reset microcontrollers.
-</details>
-
-**Think 2. How would you add speed control?**
-
-<details><summary>Answer</summary>
-
-PWM on the enable pin (analogWrite) — duty cycle sets average voltage.
-</details>
-
-**Debugging challenge. Motor spins one way and never reverses, though blocks alternate. Suspects?**
-
-<details><summary>Answer</summary>
-
-One input wire (D6 or D7) not actually reaching the driver, or a dead driver channel.
-</details>
+- [ ] Run it: direction reverses every 2 s, driven by swapping which of D6/D7 is HIGH.
+- [ ] Set both inputs HIGH in a copy, predict the result (motor stops/brakes), then run.
+- [ ] Point at where motor current flows now vs in Module 02 — that path is the whole lesson.
 
 ## I · Mini challenge
-Add PWM speed ramp-up before each direction change.
+Add a stop pause between direction changes (both inputs LOW for 500 ms). Stretch, only if your build wires the L293D enable pin to a PWM pin: ramp speed with `analogWrite` on enable — the enable wiring was not readable in this capture, so check your own circuit first.
 
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/9Fk9RTF3Q6W-dc-motor-with-driver?sharecode=_yC8glXyuCV6Zn2tUB0BuiD0u3QUlbwtyVOKKrVEC14)
@@ -135,12 +85,12 @@ Add PWM speed ramp-up before each direction change.
 - 🎬 **Watch:** ▶ [DC Motor Control with L293D Driver IC — Block Coding](https://www.youtube.com/watch?v=KTEZGv4A0ZY) — 7:23 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [Arduino Car Control with L293D — Block Coding](https://www.youtube.com/watch?v=4EXVWAPThxc) — 11:14 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain DC Motor with Motor Driver (L293D) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain DC Motor with Motor Driver (L293D) to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../08-pir-sensor/README.md) · [Next →](../10-lcd-display/README.md)
