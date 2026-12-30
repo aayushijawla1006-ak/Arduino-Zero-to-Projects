@@ -5,16 +5,15 @@
 ← [Previous](../10-lcd-display/README.md) · [All modules](../README.md) · [Next: Programming →](../../02-arduino-programming/README.md)
 
 ## Learning objectives
-- Explain what this component does and where it is used.
-- Identify its pins and wire it safely.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Debug the five classic mistakes below.
+- Explain wiper voltage → `analogRead` 0–1023 on A0.
+- Explain `map(..., 0, 1023, 30, 255)` and why the LED never fully turns off.
+- Explain PWM brightness on pin 11 vs a true analog voltage.
 
 ## A · Introduction
 A potentiometer is a variable resistor you turn by hand: volume knobs, dimmers, joystick axes. It is the friendliest analog input there is.
 
 ## B · Internal working
-The wiper slides along a resistive track, picking a voltage between GND and 5 V. Arduino reads 0–1023 on A0; `map()` rescales that to PWM 0–255 for LED brightness.
+The wiper slides along a resistive track, picking a voltage between GND and 5 V. Arduino reads 0–1023 on A0; `map()` rescales that to PWM brightness — here 30–255, not the full 0–255 (Section E explains the floor).
 
 ## C · Component identification
 - Outer leg → 5 V
@@ -57,7 +56,7 @@ void loop() {
 **Notice the floor of 30:** brightness maps to 30–255, not 0–255, so the LED never goes fully dark. Deliberate or accidental — either way, it is a design choice hiding in one number.
 
 ## F · How to test
-Open the [Tinkercad simulation](https://www.tinkercad.com/things/coaSvLcDpya-potentiometer?sharecode=bS63e0996dqfhQavDdre1leabCL3BpYgq071ovfB5S4) and press **Start Simulation**. Turn the knob in simulation: LED brightness follows smoothly; serial shows both values.
+Open the [Tinkercad simulation](https://www.tinkercad.com/things/coaSvLcDpya-potentiometer?sharecode=bS63e0996dqfhQavDdre1leabCL3BpYgq071ovfB5S4) and press **Start Simulation**. Turn the knob in simulation: LED brightness follows smoothly; serial prints the mapped brightness (30–255) — the raw A0 value is not printed by this code.
 
 ## G · Troubleshooting — five classic mistakes
 1. Brightness jumps full on/off — LED on non-PWM pin or digitalWrite used.
@@ -66,61 +65,12 @@ Open the [Tinkercad simulation](https://www.tinkercad.com/things/coaSvLcDpya-pot
 4. Reversed control — outer legs swapped.
 5. Flickery reading — loose wiper connection.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. analogRead range is…**
-- A. 0–255
-- B. 0–1023
-- C. HIGH/LOW
-- D. 0–5
-
-<details><summary>Answer</summary>
-
-**B** — 10-bit ADC.
-</details>
-
-**MCQ 2. analogWrite range is…**
-- A. 0–1023
-- B. 0–255
-- C. 0–100
-- D. HIGH/LOW
-
-<details><summary>Answer</summary>
-
-**B** — 8-bit PWM duty.
-</details>
-
-**MCQ 3. `map()` does what?**
-- A. Moves pins
-- B. Rescales a value between ranges
-- C. Draws a map
-- D. Reads serial
-
-<details><summary>Answer</summary>
-
-**B** — Linear rescaling.
-</details>
-
-**Think 1. Why is analogWrite not true analog voltage?**
-
-<details><summary>Answer</summary>
-
-It is fast digital switching (PWM); average effect looks analog to eyes/motors.
-</details>
-
-**Think 2. Why map to 30–255 instead of 0–255?**
-
-<details><summary>Answer</summary>
-
-Keeps a visible minimum glow — or a bug, depending on intent. Decide consciously.
-</details>
-
-**Debugging challenge. Knob works but LED snaps between off and full. Cause?**
-
-<details><summary>Answer</summary>
-
-Brightness written with digitalWrite, or LED on a non-PWM pin.
-</details>
+- [ ] Turn the knob end to end: serial brightness runs 30 → 255 and the LED follows, never fully dark.
+- [ ] Change the map floor 30 → 0 in a copy and confirm the LED now reaches fully off.
+- [ ] Predict brightness at mid-knob (~512) before checking serial: about 142.
 
 ## I · Mini challenge
 Control servo angle (Module 04) with the potentiometer instead of LED brightness.
@@ -128,15 +78,15 @@ Control servo angle (Module 04) with the potentiometer instead of LED brightness
 ## J · Learning links
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/coaSvLcDpya-potentiometer?sharecode=bS63e0996dqfhQavDdre1leabCL3BpYgq071ovfB5S4)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
-- [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
+- [analogRead()](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogread/) · [analogWrite()](https://docs.arduino.cc/language-reference/en/functions/analog-io/analogwrite/) · [map()](https://docs.arduino.cc/language-reference/en/functions/math/map/) — official Arduino documentation
 - 🎬 **Watch:** ▶ [Servo with Potentiometer — Servo Motor Code](https://www.youtube.com/watch?v=pS8iDSiKTWM) — 5:35 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain Potentiometer to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain Potentiometer to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../10-lcd-display/README.md) · [Next: Programming →](../../02-arduino-programming/README.md)
