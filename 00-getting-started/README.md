@@ -8,6 +8,8 @@
 | 3 | [Breadboard Guide](breadboard-guide.md) | Rows, rails, jumper wires |
 | 4 | [Tinkercad Setup](tinkercad-setup.md) | Run your first simulation |
 
+**How to use this level:** read a page, then immediately open the linked simulation and poke it — no page here needs memorising before Level 1. Stuck on a word later? Come back; these four pages are the glossary.
+
 **Next →** [Level 1: Component Laboratory](../01-component-laboratory/README.md)
 
 - [ ] I can explain voltage vs current in my own words.
