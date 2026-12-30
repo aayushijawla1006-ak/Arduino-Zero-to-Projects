@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="ARDUINO: ZERO TO PROJECTS — From Your First LED to Building Intelligent Electronic Systems.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081a33"/>
+      <stop offset="0.55" stop-color="#0b2a52"/>
+      <stop offset="1" stop-color="#1256a0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39c2d7"/>
+      <stop offset="1" stop-color="#7ee0f2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7ee0f2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7ee0f2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="640" cy="150" r="260" fill="url(#glow)"/>
+
+  <!-- circuit traces, left -->
+  <g stroke="#2f7fc4" stroke-width="3" fill="none" opacity="0.9">
+    <path d="M0 78 H150 L205 133 H300"/>
+    <path d="M0 150 H110 L160 200 H255"/>
+    <path d="M0 292 H180 L235 237 H320"/>
+    <path d="M70 360 V300 L120 250"/>
+  </g>
+  <!-- circuit traces, right -->
+  <g stroke="#2f7fc4" stroke-width="3" fill="none" opacity="0.9">
+    <path d="M1280 78 H1130 L1075 133 H980"/>
+    <path d="M1280 150 H1170 L1120 200 H1025"/>
+    <path d="M1280 292 H1100 L1045 237 H960"/>
+    <path d="M1210 360 V300 L1160 250"/>
+  </g>
+  <!-- pads -->
+  <g fill="#39c2d7">
+    <circle cx="300" cy="133" r="7"/><circle cx="255" cy="200" r="7"/><circle cx="320" cy="237" r="7"/>
+    <circle cx="980" cy="133" r="7"/><circle cx="1025" cy="200" r="7"/><circle cx="960" cy="237" r="7"/>
+    <circle cx="150" cy="78" r="5"/><circle cx="1130" cy="78" r="5"/>
+    <circle cx="180" cy="292" r="5"/><circle cx="1100" cy="292" r="5"/>
+  </g>
+  <!-- lit LEDs -->
+  <g>
+    <circle cx="205" cy="133" r="16" fill="url(#glow)"/><circle cx="205" cy="133" r="7" fill="#ffd166"/>
+    <circle cx="1075" cy="133" r="16" fill="url(#glow)"/><circle cx="1075" cy="133" r="7" fill="#7ee0f2"/>
+    <circle cx="160" cy="200" r="14" fill="url(#glow)"/><circle cx="160" cy="200" r="6" fill="#ff7b7b"/>
+    <circle cx="1120" cy="200" r="14" fill="url(#glow)"/><circle cx="1120" cy="200" r="6" fill="#8be08b"/>
+  </g>
+
+  <text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="6" fill="#7ee0f2">INTERACTIVE · BEGINNER-FIRST · REAL CIRCUITS</text>
+  <text x="640" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="62" font-weight="800" fill="#ffffff">ARDUINO: ZERO TO PROJECTS</text>
+  <rect x="520" y="182" width="240" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="640" y="228" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#d7f1fa">From Your First LED to Building Intelligent Electronic Systems.</text>
+
+  <!-- level chips -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <g fill="none" stroke="#39c2d7" stroke-width="2">
+      <rect x="336" y="262" width="140" height="38" rx="19"/>
+      <rect x="492" y="262" width="140" height="38" rx="19"/>
+      <rect x="648" y="262" width="140" height="38" rx="19"/>
+      <rect x="804" y="262" width="140" height="38" rx="19"/>
+    </g>
+    <text x="406" y="287" fill="#ffffff">LEVELS 0–5</text>
+    <text x="562" y="287" fill="#ffffff">11 MODULES</text>
+    <text x="718" y="287" fill="#ffffff">12 SIMULATIONS</text>
+    <text x="874" y="287" fill="#ffffff">BLOCKS → C++</text>
+  </g>
+</svg>
