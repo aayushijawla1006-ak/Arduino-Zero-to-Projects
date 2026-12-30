@@ -125,7 +125,10 @@ Print your name on row 0 and a live counter on row 1.
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/8t5sepS73Ql-16x2-lcd?sharecode=8Lyty398WOkmm85ypYRC5f9aCBcuI7mwoldIVzOdJiI)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Print Your Name in LCD — Text Coding](https://www.youtube.com/watch?v=JkEP_0k0-MI) — 10:48 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [LCD with Arduino — Interface LCD](https://www.youtube.com/watch?v=t91pe0hFpkg) — 12:49 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [I2C LCD Configuration with Arduino Uno](https://www.youtube.com/watch?v=FSvoH_zhRyc) — 6:07 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain 16×2 LCD Display to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
