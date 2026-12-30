@@ -13,3 +13,8 @@
 - [ ] I can explain voltage vs current in my own words.
 - [ ] I know why an LED needs a resistor.
 - [ ] I ran a Tinkercad simulation.
+
+## 🎬 Watch first (Hindi)
+- 🎬 **Watch:** ▶ [Getting Started with Tinkercad (Hindi)](https://www.youtube.com/watch?v=eNdmu0VTPQU) — 8:33 · EAZYTRONIC
+- 🎬 **Watch:** ▶ [LEDs & Breadboards with Arduino — Blink LED (Hindi)](https://www.youtube.com/watch?v=vE5IPXKCQbQ) — 7:09 · EAZYTRONIC
+- ▶ [How to Use a Breadboard in Hindi: A Beginner's Guide](https://youtu.be/xXvGHVFpq7c?si=Z3tSlRVSGNxrefX1) — TEKNOISTIX
