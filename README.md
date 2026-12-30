@@ -126,58 +126,6 @@ mindmap
       [🚀 Internship-ready]
 ```
 
-### 🌈 The same map, in colour — your power-up route
-
-```mermaid
-flowchart LR
-    L0["🌱 LEVEL 0<br/><b>SPAWN</b><br/>basics"] --> L1["🧪 LEVEL 1<br/><b>LAB</b><br/>11 components"]
-    L1 --> L2["💻 LEVEL 2<br/><b>CODE</b><br/>spells"]
-    L2 --> L3["🔗 LEVEL 3<br/><b>COMBINE</b><br/>systems"]
-    L3 --> L4["🏠 LEVEL 4<br/><b>SMART HOME</b><br/>final boss"]
-    L4 --> L5["🏆 LEVEL 5<br/><b>C++</b><br/>level up"]
-    classDef green fill:#d9f7e3,stroke:#2ea44f,stroke-width:3px,color:#0b2a52
-    classDef blue fill:#d7f1fa,stroke:#1256a0,stroke-width:3px,color:#0b2a52
-    classDef purple fill:#e9ddff,stroke:#8250df,stroke-width:3px,color:#0b2a52
-    classDef orange fill:#ffe8cc,stroke:#e8590c,stroke-width:3px,color:#0b2a52
-    classDef navy fill:#0b2a52,stroke:#39c2d7,stroke-width:3px,color:#ffffff
-    classDef gold fill:#fff3bf,stroke:#f08c00,stroke-width:3px,color:#0b2a52
-    class L0 green
-    class L1 blue
-    class L2 purple
-    class L3 orange
-    class L4 navy
-    class L5 gold
-```
-
-| 🎮 Level | ⚡ Superpower you unlock | 🎯 First click |
-|---|---|---|
-| 🌱 **0 · Spawn** | Explain voltage, current, resistance like a pro | [Getting Started](00-getting-started/README.md) |
-| 🧪 **1 · Lab** | Wire + code 11 real components | [Component Laboratory](01-component-laboratory/README.md) |
-| 💻 **2 · Code** | Write `setup()` / `loop()` without copying | [Programming](02-arduino-programming/README.md) |
-| 🔗 **3 · Combine** | Make sensors talk to each other | [Integration](03-circuit-integration/README.md) |
-| 🏠 **4 · Smart Home** | One system: light + motion + gas + door + LCD | [Smart Home](04-integrated-projects/smart-home-monitoring-system/README.md) |
-| 🏆 **5 · C++** | Turn your blocks into real Arduino code | [Blocks to C++](05-blocks-to-cpp/README.md) |
-
----
-
-## 🎯 Where do I start? *(30-second test)*
-
-```mermaid
-flowchart TD
-    A{"🤔 Be honest —<br/>what is your level today?"}
-    A -->|"😶 Electronics? Never touched it"| B["🌱 LEVEL 0<br/><b>Spawn here</b>"]
-    A -->|"🔋 Voltage & current make sense"| C["🧪 LEVEL 1<br/><b>Enter the Lab</b>"]
-    A -->|"🔌 I can wire sensors already"| D["🔗 LEVEL 3<br/><b>Combine powers</b>"]
-    A -->|"🏠 Show me the final boss"| E["🏠 LEVEL 4<br/><b>Smart Home</b>"]
-    B --> C --> F["💻 LEVEL 2<br/><b>Code spells</b>"] --> D --> E --> G["🏆 LEVEL 5<br/><b>Real C++</b>"]
-    classDef q fill:#0b2a52,stroke:#39c2d7,stroke-width:3px,color:#ffffff
-    classDef a fill:#e8f6fa,stroke:#39c2d7,stroke-width:2px,color:#0b2a52
-    classDef b fill:#fff3bf,stroke:#f08c00,stroke-width:3px,color:#0b2a52
-    class A q
-    class B,C,D,F a
-    class E,G b
-```
-
 ---
 
 ## ✨ Why this course hits different
@@ -192,26 +140,6 @@ flowchart TD
 - 💸 **Zero cost** — free Tinkercad simulations. No kit, no shipping, no excuses.
 - ✅ **Honest labels** — original vs fixed vs created-for-learning, always marked.
 
-## 🔁 Every module = one power loop
-
-```mermaid
-flowchart LR
-    A["👀 SEE<br/>complete circuit"] --> B["🧠 UNDERSTAND<br/>inside story"]
-    B --> C["▶️ SIMULATE<br/>press Start"]
-    C --> D["📋 COPY<br/>paste the code"]
-    D --> E["🔧 BREAK IT<br/>change one value"]
-    E --> F["🛠️ CHALLENGE<br/>tweak + integrate"]
-    F --> G["🏆 LEVEL UP<br/>next module"]
-    classDef s1 fill:#d9f7e3,stroke:#2ea44f,stroke-width:2px,color:#0b2a52
-    classDef s2 fill:#d7f1fa,stroke:#1256a0,stroke-width:2px,color:#0b2a52
-    classDef s3 fill:#0b2a52,stroke:#39c2d7,stroke-width:2px,color:#ffffff
-    classDef s4 fill:#fff3bf,stroke:#f08c00,stroke-width:2px,color:#0b2a52
-    class A,B s1
-    class C,D s2
-    class E,F s4
-    class G s3
-```
-
 ---
 
 ## 🌱 Level 0 · Spawn Point
@@ -225,18 +153,6 @@ flowchart LR
 ## 🧪 Level 1 · The Component Laboratory
 
 <img src="assets/levels/level-1.svg" width="100%" alt="Level 1 Component Lab — LED, spinning motor, sweeping servo and ultrasonic waves">
-
-
-**👀 Meet the sensors first** — the four senses your Arduino is about to grow:
-
-<table>
-<tr>
-<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ MQ-2 Gas — complete circuit"></a><br><b>🌫️ MQ-2 Gas</b><br><sub>a nose for smoke</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/06-ultrasonic-sensor/README.md"><img src="01-component-laboratory/06-ultrasonic-sensor/circuit.png" width="180" alt="📏 Ultrasonic — complete circuit"></a><br><b>📏 Ultrasonic</b><br><sub>echo eyes</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 LDR — complete circuit"></a><br><b>🌗 LDR</b><br><sub>darkness sense</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ PIR — complete circuit"></a><br><b>👁️ PIR</b><br><sub>motion sense</sub></td>
-</tr>
-</table>
 
 > [!TIP]
 > 👇 **Every card = the complete circuit.** Click the image to open the module. Click **▶ Simulate** to run it live in Tinkercad.
@@ -369,24 +285,11 @@ flowchart LR
 - 🐛 Debug a whole system, not just one wire
 - 👉 **[Start Level 3 →](03-circuit-integration/README.md)**
 
-**🧩 The team you are combining** — three senses, one brain:
-
-<table>
-<tr>
-<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 LDR — complete circuit"></a><br><b>🌗 LDR</b><br><sub>is it dark?</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ PIR — complete circuit"></a><br><b>👁️ PIR</b><br><sub>someone there?</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ MQ-2 — complete circuit"></a><br><b>🌫️ MQ-2</b><br><sub>gas rising?</sub></td>
-<td align="center" valign="top"><a href="04-integrated-projects/smart-home-monitoring-system/README.md"><img src="04-integrated-projects/smart-home-monitoring-system/circuit.png" width="180" alt="🏠 Together — complete circuit"></a><br><b>🏠 Together</b><br><sub>one smart system</sub></td>
-</tr>
-</table>
-
-
 ---
 
 ## 🏠 Level 4 · The Smart Home
 
 <img src="assets/levels/level-4.svg" width="100%" alt="Level 4 Smart Home — house reacting to darkness, motion and gas">
-
 
 ### 🌙 *Dark outside. Someone moves. Gas rises. The house reacts.*
 
@@ -419,18 +322,6 @@ flowchart LR
 | 🌫️ Gas monitoring | Module 05 · MQ-2 | Keeps a nose on the air |
 | 🚪 Servo door | Module 04 · Servo | Opens on sensor command |
 | 🖥️ LCD display | Module 10 · LCD | Greets: **Hey / Aayushi Kumari** |
-
-**🔍 Every subsystem, up close** — click any circuit to revisit its module:
-
-<table>
-<tr>
-<td align="center" valign="top"><a href="01-component-laboratory/07-ldr-street-light/README.md"><img src="01-component-laboratory/07-ldr-street-light/circuit.png" width="180" alt="🌗 Auto light — complete circuit"></a><br><b>🌗 Auto light</b><br><sub>Module 07</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/08-pir-sensor/README.md"><img src="01-component-laboratory/08-pir-sensor/circuit.png" width="180" alt="👁️ Motion — complete circuit"></a><br><b>👁️ Motion</b><br><sub>Module 08</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/05-gas-sensor/README.md"><img src="01-component-laboratory/05-gas-sensor/circuit.png" width="180" alt="🌫️ Gas guard — complete circuit"></a><br><b>🌫️ Gas guard</b><br><sub>Module 05</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/04-servo-motor/README.md"><img src="01-component-laboratory/04-servo-motor/circuit.png" width="180" alt="🚪 Servo door — complete circuit"></a><br><b>🚪 Servo door</b><br><sub>Module 04</sub></td>
-<td align="center" valign="top"><a href="01-component-laboratory/10-lcd-display/README.md"><img src="01-component-laboratory/10-lcd-display/circuit.png" width="180" alt="🖥️ LCD greeting — complete circuit"></a><br><b>🖥️ LCD greeting</b><br><sub>Module 10</sub></td>
-</tr>
-</table>
 
 - 💡 **Dark OR motion → LED on.** Two sensors, one smart decision — traced step by step in the project page.
 - 🔜 **Next upgrade:** live sensor values dancing on the LCD.
@@ -468,37 +359,15 @@ flowchart LR
     style D fill:#0b2a52,stroke:#39c2d7,color:#ffffff
 ```
 
-### 🟢 Level A — Tweak one component
+| Ladder | What you do | Missions |
+|---|---|---|
+| 🟢 **[Level A — Tweak one component](06-practice-and-challenges/README.md#-level-a--tweak-one-component)** | Change one number, predict, verify | Traffic light · threshold hunter · servo dance · gas baseline · motor speed |
+| 🟡 **[Level B — Add a situation](06-practice-and-challenges/README.md#-level-b--add-a-situation)** | Real-life conditions with `AND` / `OR` / thresholds | Night guard · two-speed gas alarm · parking sensor · toggle button |
+| 🟠 **[Level C — Integrate two components](06-practice-and-challenges/README.md#-level-c--integrate-two-components)** | One component senses, another acts or displays | Button door · light meter · motion door · distance display · knob steering · gas monitor |
+| 🏠 **[Smart Home upgrades](06-practice-and-challenges/README.md#-smart-home-upgrades)** | Level up the final boss, one upgrade at a time | Live dashboard · emergency mode · smart night mode · manual override |
 
-| Mission | Components | ✅ Success check | Start |
-| --- | --- | --- | --- |
-| 🚦 **Traffic-light blink** — red 2 s, yellow 0.5 s, green 2 s, repeat | 3 LEDs | Correct order + timing, no overlap | [Module 01](01-component-laboratory/01-led-blinking/README.md) |
-| 🎚️ **Threshold hunter** — find the exact LDR value where your room flips dark | LDR + LED | You can state your threshold number | [Module 07](01-component-laboratory/07-ldr-street-light/README.md) |
-| 🦾 **Servo dance** — 0° → 45° → 90° → 180° → back, 1 s each | Servo | Smooth stops at every angle | [Module 04](01-component-laboratory/04-servo-motor/README.md) |
-| 🌫️ **Gas baseline** — record normal reading, then set alarm at baseline + 100 | MQ-2 | Alarm only when gas rises | [Module 05](01-component-laboratory/05-gas-sensor/README.md) |
-
-### 🟡 Level B — Add a situation
-
-| Mission | Situation | ✅ Success check | Start |
-| --- | --- | --- | --- |
-| 🌙 **Night guard** — light ON only when dark **AND** motion | LDR + PIR + LED | Bright+motion = OFF, dark+still = OFF, dark+motion = ON | [07](01-component-laboratory/07-ldr-street-light/README.md) + [08](01-component-laboratory/08-pir-sensor/README.md) |
-| 🚨 **Gas alarm** — gas high → LED blinks fast, else slow heartbeat | MQ-2 + LED | Two clearly different blink speeds | [Module 05](01-component-laboratory/05-gas-sensor/README.md) |
-| 📏 **Parking sensor** — far = LED off, near = slow blink, too near = solid ON | Ultrasonic + LED | All 3 zones work as object moves | [Module 06](01-component-laboratory/06-ultrasonic-sensor/README.md) |
-| 🔘 **Double-press** — 1 press = LED on, 2nd press = LED off (toggle) | Button + LED | LED remembers state between presses | [Module 03](01-component-laboratory/03-push-button/README.md) |
-
-### 🟠 Level C — Integrate two components
-
-| Mission | Integration | ✅ Success check | Start |
-| --- | --- | --- | --- |
-| 🚪 **Button door** — press → servo opens 90° + LED on, release → closes | Button + Servo + LED | Door + light always agree | [Module 04](01-component-laboratory/04-servo-motor/README.md) |
-| 🖥️ **Light meter** — LCD shows live LDR value + `DARK`/`BRIGHT` | LDR + LCD | Numbers change as you cover the LDR | [07](01-component-laboratory/07-ldr-street-light/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
-| 👁️ **Motion door** — PIR sees you → servo door opens for 3 s | PIR + Servo | Opens on motion, auto-closes | [08](01-component-laboratory/08-pir-sensor/README.md) + [04](01-component-laboratory/04-servo-motor/README.md) |
-| 📏 **Distance display** — ultrasonic distance live on LCD in cm | Ultrasonic + LCD | LCD tracks the moving object | [06](01-component-laboratory/06-ultrasonic-sensor/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
-| 🎛️ **Knob steering** — potentiometer directly controls servo angle | Pot + Servo | Full knob turn = 0° → 180° | [11](01-component-laboratory/11-potentiometer/README.md) + [04](01-component-laboratory/04-servo-motor/README.md) |
-| 🌫️ **Gas monitor** — LCD shows gas value + `SAFE`/`DANGER` | MQ-2 + LCD | Warning flips at your threshold | [05](01-component-laboratory/05-gas-sensor/README.md) + [10](01-component-laboratory/10-lcd-display/README.md) |
-
-- 🏠 **Final boss upgrades** — live sensor values on the Smart Home LCD, gas + motion together, door that stays open while gas is high → [all challenge cards](06-practice-and-challenges/README.md)
-- 📋 Rule of the ladder: finish one level before jumping — every challenge reuses a circuit you already simulated
+- 📋 **Rule of the ladder:** finish one level before jumping — every challenge reuses a circuit you already simulated, with a **Verify** check and a **Stretch** twist in the [challenge hub](06-practice-and-challenges/README.md).
+- 🔧 Short on time? Pick a one-line twist from [Modification challenges](06-practice-and-challenges/modification-challenges.md).
 
 ## ✅ Your progress checklist
 
@@ -548,7 +417,7 @@ assets/                      🎨 Banner, component strip, level banners, diagra
 
 ## ✍️ Author & attribution
 
-- 👩‍💻 Created by **Aayushi** ([@aayushijawla1-dev](https://github.com/aayushijawla1-dev))
+- 👩‍💻 Created by **Aayushi** ([@aayushijawla1006-ak](https://github.com/aayushijawla1006-ak))
 - 🧪 **Her work:** the Tinkercad experiments linked throughout
 - 🤖 **AI-assisted:** documentation, challenges, website — verified against her actual circuits
 - 🌐 **External:** Arduino docs and linked videos belong to their creators
