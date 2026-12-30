@@ -5,10 +5,9 @@
 ← [Previous](../02-dc-motor/README.md) · [All modules](../README.md) · [Next →](../04-servo-motor/README.md)
 
 ## Learning objectives
-- Explain what a push button does and where it is used.
-- Identify its pins and wire it safely with a pull-down resistor.
-- Run Aayushi's Tinkercad simulation and predict its behaviour.
-- Spot why a program without a `forever` loop runs only once — and fix it.
+- Explain pull-down resistors and floating inputs in your own words.
+- Trace press → D10 HIGH → LED on D12, and release → LOW → off.
+- Spot why blocks outside a `forever` loop run only once — and fix it.
 
 ## A · Introduction
 - 🔘 A push button is the simplest input: a human decision turned into **HIGH** or **LOW**.
@@ -38,13 +37,6 @@
 
 - ⚡ Logic: **press = pin 10 HIGH = LED ON** · **release = pin 10 LOW = LED OFF**
 - ✅ Verified build: Uno, red LED, push button, 2 × 1 kΩ, no breadboard.
-
-<details><summary>🎨 Extra help — starter diagram (different pins, same idea)</summary>
-
-<a href="starter-circuit.svg"><img src="starter-circuit.svg" width="100%" alt="Starter diagram: push button with pull-down resistor, LED with resistor — press = LED on"></a>
-
-This animated diagram was made earlier as a learning aid. It uses different pin numbers (button pin 2, LED pin 8) — Aayushi's actual build above uses **button D10, LED D12**. Follow the screenshot for her circuit.
-</details>
 
 ## E · Code — copy it, run it, change it
 
@@ -98,61 +90,12 @@ void loop() {  // <-- the loop her blocks are missing
 4. Press does nothing — input pin in code ≠ wired pin (here: button **D10**, LED **D12**).
 5. LED inverted — pull-up wiring reads LOW when pressed; invert the condition.
 
-## H · Knowledge check
+## H · Verify by doing
+Prove it in the simulation:
 
-**MCQ 1. A floating input pin reads…**
-- A. Always LOW
-- B. Always HIGH
-- C. Random values
-- D. 0 V exactly
-
-<details><summary>Answer</summary>
-
-**C** — Nothing defines its voltage, so noise decides.
-</details>
-
-**MCQ 2. A pull-down resistor connects the input pin to…**
-- A. 5 V
-- B. GND
-- C. The LED
-- D. A0
-
-<details><summary>Answer</summary>
-
-**B** — Resting state = LOW; press = HIGH.
-</details>
-
-**MCQ 3. `digitalRead(10)` returns…**
-- A. 0–1023
-- B. HIGH or LOW
-- C. Voltage
-- D. PWM
-
-<details><summary>Answer</summary>
-
-**B** — Digital inputs are two-state.
-</details>
-
-**Think 1. The blocks look correct, yet the button stops responding. Why?**
-
-<details><summary>Answer</summary>
-
-No `forever` loop: the check runs once at start. Wrap the blocks in `forever` (or the code in `loop()`) so the button is read continuously.
-</details>
-
-**Think 2. Pull-up vs pull-down: what changes in code?**
-
-<details><summary>Answer</summary>
-
-Pressed level flips (LOW vs HIGH), so the condition inverts.
-</details>
-
-**Debugging challenge. Your LED turns ON when released and OFF when pressed. Cause?**
-
-<details><summary>Answer</summary>
-
-Pull-up wiring (or an inverted condition). Swap the condition or the resistor side — then note which you chose.
-</details>
+- [ ] Run as built: press after start and confirm nothing changes — the missing `forever`, live.
+- [ ] Add `forever`, restart, and prove press = on / release = off ten times in a row.
+- [ ] Remove the pull-down in a copy and watch the input misbehave; restore it and explain the difference.
 
 ## I · Mini challenge
 - 🔧 Add the `forever` loop and prove press = on, release = off.
@@ -166,13 +109,13 @@ Pull-up wiring (or an inverted condition). Swap the condition or the resistor si
 - 🎬 **Watch:** ▶ [Push Button Control LED — Block Coding](https://www.youtube.com/watch?v=HB9fo06zjM4) — 7:30 · EAZYTRONIC
 - 🎬 **Watch:** ▶ [Push Button LED — Code](https://www.youtube.com/watch?v=zQWgQ7_mTmQ) — 5:15 · EAZYTRONIC
 - 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
-- Copyable AI prompt: `Explain Push Button Controlling LED to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
+- Copyable AI prompt: `Explain Push Button Controlling LED to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with one change I should try in the simulation.`
 
 ## Completion checklist
 - [ ] I can explain this component without looking.
 - [ ] I ran the simulation and predicted behaviour before pressing start.
 - [ ] I found the missing-`forever` bug and fixed it.
-- [ ] I answered the knowledge check.
+- [ ] I completed every Section H verify-by-doing check in the simulation.
 - [ ] I attempted the mini challenge.
 
 ← [Previous](../02-dc-motor/README.md) · [Next →](../04-servo-motor/README.md)
