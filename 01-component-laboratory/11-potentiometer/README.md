@@ -129,7 +129,8 @@ Control servo angle (Module 04) with the potentiometer instead of LED brightness
 - ▶ [Aayushi's Tinkercad simulation](https://www.tinkercad.com/things/coaSvLcDpya-potentiometer?sharecode=bS63e0996dqfhQavDdre1leabCL3BpYgq071ovfB5S4)
 - [Arduino Language Reference](https://www.arduino.cc/reference/en/)
 - [digitalWrite() — official Arduino documentation](https://docs.arduino.cc/language-reference/en/functions/digital-io/digitalwrite)
-- YouTube: see the [curated library](../../07-learning-resources/youtube-resources.md) *(curation in progress — no unverified links)*
+- 🎬 **Watch:** ▶ [Servo with Potentiometer — Servo Motor Code](https://www.youtube.com/watch?v=pS8iDSiKTWM) — 5:35 · EAZYTRONIC
+- 🎬 More: [YouTube library by module](../../07-learning-resources/youtube-resources.md)
 - Copyable AI prompt: `Explain Potentiometer to me as if I have never studied electronics. Start with appearance, internal working, pins, Arduino connections and real-world uses. Use analogies and end with 3 questions for me.`
 
 ## Completion checklist
